@@ -1,6 +1,6 @@
 // เซิร์ฟเวอร์เกมสิบไม้พอดี: 1 ห้อง = 1 Durable Object
 import { DurableObject } from "cloudflare:workers";
-import { C, has, newGame, act } from "../public/game.js";
+import { C, has, newGame, act, waiting } from "../public/game.js";
 
 const COLORS = 10, FACES = 10; // จำนวนสีและตัวละครให้เลือก ต้องตรงกับ COL และ HAT ใน index.html
 const MAX = 6, DAY = 864e5, num = v => (Number.isInteger(v) ? v : -1);
@@ -42,7 +42,7 @@ export class Room extends DurableObject {
     const out = { host: who(host), seats: seats.map(s => ({ name: s.name, id: who(s.id), on: on.has(s.id), c: s.c, f: s.f, wins: s.wins || 0 })), last: last || null, g: null };
     if (g) out.g = {
       id: g.id, n: g.n, t: g.t, who: g.who, ph: g.ph, r: g.r, left: g.left, acted: g.acted, placed: g.placed, show: g.show, hits: g.hits, log: g.log, win: g.win, dir: g.dir, lock: g.lock, mute: g.mute,
-      deck: { length: g.deck.length }, pend: g.pend && { c: g.pend.c, by: g.pend.by, tg: g.pend.tg, q: g.pend.q },
+      deck: { length: g.deck.length }, pend: g.pend && { c: g.pend.c, by: g.pend.by, tg: g.pend.tg, q: g.pend.q, ask: g.pend.ask },
       p: g.p.map(p => ({ name: p.name, id: who(p.id), c: p.c, f: p.f, on: on.has(p.id), away: p.away, skip: p.skip, h: p.id === id ? p.h : hide(p.h), tr: p.id === id ? p.tr : hide(p.tr) })),
     };
     return out;
@@ -87,10 +87,10 @@ export class Room extends DurableObject {
     }
     else if (m.t === "again" && g?.ph === "end" && me >= 0) R.g = null; // กลับห้องรอ
     else if (me < 0 || !g || g.ph === "end") return;
-    else if (m.t === "act" && me === g.who && KINDS.includes(m.a?.k)) this.play({ k: m.a.k, i: num(m.a.i), tg: num(m.a.tg), v: num(m.a.v) });
+    else if (m.t === "act" && waiting(g).includes(me) && KINDS.includes(m.a?.k)) this.play({ w: me, k: m.a.k, i: num(m.a.i), tg: num(m.a.tg), v: num(m.a.v) });
     else if (m.t === "call" && typeof m.c === "string" && has(C, m.c) && g.p[me].tr.includes(m.c)) this.play({ k: "call", c: m.c, by: id, tg: num(m.tg), x: "" });
-    else if (m.t === "skip" && me !== g.who) {
-      const p = g.p[g.who], wait = p.away || !this.online().has(p.id) ? 5000 : 38000;
+    else if (m.t === "skip" && !waiting(g).includes(me)) {
+      const on = this.online(), wait = waiting(g).every(i => g.p[i].away || !on.has(g.p[i].id)) ? 5000 : 38000;
       if (Date.now() - (R.at || 0) < wait) return this.tell(ws, { t: "err", m: "รอเขาอีกนิดนะ" });
       this.play({ k: "skip" });
     } else return;
