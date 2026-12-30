@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>สิบไม้พอดี</title>
+<meta name="description" content="เกมการ์ดป่วนข้างรถเข็นลูกชิ้น เล่นออนไลน์กับเพื่อน 2–6 คน">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='9' fill='%23c4682a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sriracha&family=Mitr:wght@300;400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffc526,#4a0f16);--ink:light-dark(#3b0d14,#fff3d6);--paper:light-dark(#fffaf0,#2c080d);--soft:light-dark(#7a4a45,#d9b3a0);--line:light-dark(#ead9b8,#6d2a30);--red:#d8281c;--sauce:light-dark(#d8281c,#b3190f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Mitr,"Noto Sans Thai",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sriracha,Mitr,cursive;font-weight:400;line-height:1.3;margin:0}b{font-weight:600}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid #1667b8;outline-offset:2px}
+.btn{min-height:44px;padding:8px 18px;border-radius:22px;background:var(--red);color:#fff;font-weight:500;box-shadow:0 3px 0 #8a120a}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #8a120a}
+.btn.alt{background:#0d7a74;box-shadow:0 3px 0 #064b47}.btn.ghost{background:none;box-shadow:inset 0 0 0 2px currentColor;color:var(--ink)}
+.btn:disabled{opacity:.45;cursor:default}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.awn{height:34px;background:repeating-linear-gradient(90deg,#d8281c 0 44px,#fffaf0 44px 88px);-webkit-mask:radial-gradient(circle at 22px 12px,#000 22px,#0000 22.5px) 0 0/44px 100%;mask:radial-gradient(circle at 22px 12px,#000 22px,#0000 22.500px) 0 0/44px 100%}
+#home .in{min-height:calc(100vh - 34px);align-content:center;max-width:1120px;margin:auto;padding:14px max(16px,4vw) 40px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 40px;align-items:center}
+#home h1{font-size:clamp(44px,8vw,80px);line-height:1.25}.lead{margin:0;max-width:38ch;font-size:17px}
+#hero{width:100%;display:block;margin-top:8px}
+.card{background:var(--paper);border-radius:20px;padding:20px}
+label{display:block;font-weight:500;margin-bottom:12px}
+input,select{display:block;width:100%;min-height:46px;margin-top:4px;padding:8px 12px;border-radius:12px;border:2px solid var(--line);background:var(--paper);font-size:16px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}.row>label{flex:1 1 120px}
+.note{color:var(--soft);font-size:14px;margin:10px 0 0}.code{font:400 48px/1.3 Sriracha;letter-spacing:.12em}
+.seats{list-style:none;padding:0;margin:10px 0 14px;display:grid;gap:4px}.seats li{display:flex;gap:10px;align-items:center;min-height:42px}.seats svg{width:40px;height:40px}
+@media(max-width:760px){#home .in{grid-template-columns:minmax(0,1fr);gap:14px}#hero{max-height:170px}}
+</style>
+<main id="home"><div class="awn"></div><div class="in">
+<section><h1>สิบไม้พอดี</h1><p class="lead">เกมการ์ดป่วนข้างรถเข็นลูกชิ้น ใครเริ่มตาโดยมีการ์ดในมือ 10 ใบพอดี ชนะทันที ปัญหาคือเพื่อนทุกคนจะไม่ยอม เล่นออนไลน์ 2–6 คน เปิดกล้องคุยกันไปด้วยจะสนุกที่สุด</p><svg id="hero" viewBox="0 0 520 260" role="img" aria-label="ลูกชิ้นเสียบไม้ทำหน้าตาตื่น"></svg></section>
+<section class="card"><div id="forms">
+<div><div><label>ชื่อของคุณ<input id="nn" maxlength="14" autocomplete="off" placeholder="เช่น นัท"></label><button class="btn" data-do="create" id="bcreate">สร้างห้องใหม่</button><div class="row" style="margin-top:18px"><label style="margin:0">รหัสห้อง<input id="rc" maxlength="4" autocomplete="off" autocapitalize="characters" placeholder="4 ตัว"></label><button class="btn alt" data-do="join" id="bjoin">เข้าห้อง</button></div><p class="note">ถ้าหลุดจากเกม ใส่รหัสและชื่อเดิมเพื่อกลับเข้าที่นั่ง</p></div></div>
+<div class="row" style="margin-top:16px"><button class="btn ghost" data-do="rules">ดูกติกา</button></div></div>
+<div id="lobby" hidden></div></section></div></main>
+
+<style>
+#game{min-height:100vh;display:flex;flex-direction:column}
+#game>*{width:100%;max-width:1200px;margin-inline:auto;padding-inline:16px}
+header{display:flex;gap:8px;align-items:center;padding-block:10px}header h2{font-size:26px;flex:1}header button{min-height:44px;padding:0 14px;border-radius:22px;background:var(--paper);font-weight:500}
+#pls{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.pl{background:var(--paper);border-radius:14px;padding:8px 10px;display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:2px 8px;align-items:center;border:3px solid #0000}
+.pl.on{border-color:var(--red)}.pl.ten{background:#d8281c;color:#fff;animation:sh .5s infinite alternate}@keyframes sh{to{transform:rotate(-1.2deg)}}
+.pl svg{width:40px;height:40px}.pl b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.3}.pl .ct{font:400 26px/1.2 Sriracha}
+.pl small{font-size:13px;display:block;font-weight:400}
+.sk{grid-column:1/-1;display:flex;align-items:center;height:16px;background:linear-gradient(#b98a4e,#b98a4e) center/100% 3px no-repeat;padding-left:4px;gap:1px}
+.sk i{flex:0 1 15px;aspect-ratio:1;max-height:15px;border-radius:50%;background:#c4682a;box-shadow:inset -2px -2px 0 #8f431380}.sk i.x{background:#3b0d14}
+#tb{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:center;padding-block:14px}
+#log{margin:0;padding:0;list-style:none;font-size:14.500px;display:grid;gap:5px}#log li:first-child,#log .rl+li{font-weight:600}#log .rl{background:var(--red);color:#fff;border-radius:8px;padding:3px 8px}#log li:nth-child(n+4){opacity:.75}
+#show{display:flex;justify-content:center;gap:10px;min-height:196px;align-items:center;flex-wrap:wrap}
+#show figure{margin:0;text-align:center;font-size:14px;max-width:150px}#show figcaption{margin-top:4px;line-height:1.3}
+#ctl{background:var(--sauce);color:#fff;border-radius:20px;padding:14px;display:grid;gap:10px;justify-items:center;text-align:center}
+#ctl p{margin:0;line-height:1.4}#ctl .t{font:400 22px/1.3 Sriracha}.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+#ctl .btn{background:#ffc526;color:#3b0d14;box-shadow:0 3px 0 #a36a00}#ctl .btn.ghost{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.k{width:132px;height:188px;border-radius:14px;padding:7px;display:flex;flex-direction:column;text-align:center;background:var(--kc);color:#3b0d14;flex:none;position:relative}
+.k .ar{background:var(--ka);border-radius:9px 9px 0 0;display:block;width:100%;height:78px}
+.k .bx{background:#fffaf0;border-radius:0 0 9px 9px;flex:1;padding:4px 5px;display:flex;flex-direction:column;justify-content:center}
+.k strong{font:400 16px/1.25 Sriracha}.k span{font-size:13px;line-height:1.3;display:block}
+.k em{position:absolute;top:10px;left:10px;font:500 13px/1.4 Mitr;background:#3b0d14;color:#fffaf0;border-radius:6px;padding:0 6px}
+.catch{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.catch div{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#5a1836;color:#fff;border-radius:14px;padding:8px 12px;font-size:15px}.catch .btn{background:#ffc526;color:#3b0d14;box-shadow:0 3px 0 #a36a00}
+.k.a{--kc:#f07818;--ka:#ffdf8a}.k.t{--kc:#5a1836;--ka:#e9a6c1}.k.c{--kc:#0d7a74;--ka:#a5e0d5}.k.bk{--kc:#d8281c}
+.k.bk svg{margin:auto;width:86px}
+#hd{padding-block:10px 18px;background:var(--paper);max-width:none!important;padding-inline:max(16px,calc((100% - 1168px)/2))!important}
+#hd h3{font-size:19px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}#hd h3 small{font:400 14px/1.8 Mitr;color:var(--soft)}
+#hand{display:flex;gap:8px;overflow-x:auto;padding:16px 4px 8px;min-height:214px;scroll-snap-type:x proximity}
+#hand button{transition:transform .15s;scroll-snap-align:start}#hand .sel{transform:translateY(-12px);box-shadow:0 0 0 4px #1667b8}#hand .dim:not(.sel){opacity:.5}
+.veil{display:grid;place-items:center;width:100%;color:var(--soft)}
+dialog{border:0;border-radius:20px;background:var(--paper);color:var(--ink);max-width:640px;width:calc(100% - 32px);padding:22px;max-height:88vh;overflow:auto}dialog::backdrop{background:#2c080dc0}
+dialog h2{font-size:30px}dialog h3{font-size:21px;margin-top:14px}dialog li{margin-bottom:6px}dialog ul{padding-left:20px;margin:8px 0}.all{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px;justify-items:center;margin:8px 0 16px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#3b0d14;color:#fffaf0;padding:10px 16px;border-radius:12px;max-width:calc(100% - 32px);width:max-content;z-index:20}
+@media(max-width:820px){#tb{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:12px}#ctl{grid-column:1/-1;grid-row:1}#show{grid-row:2;grid-column:2}#log{grid-row:2}}
+@media(max-width:600px){#game>*{padding-inline:10px}#pls{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pl{padding:5px 8px;grid-template-columns:30px minmax(0,1fr) auto}.pl svg{width:30px;height:30px}.pl .ct{font-size:22px}header{padding-block:6px;gap:6px;font-size:14px}header h2{font-size:17px;white-space:nowrap}header button{padding:0 10px}header span{line-height:1.25}#tb{padding-block:10px;align-items:start}.pl small{white-space:nowrap}#log li:nth-child(n+5){display:none}#show figure+figure{display:none}}
+</style>
+<main id="game" hidden><header><h2>สิบไม้พอดี</h2><span id="rcode"></span><span id="rnd"></span><button data-do="rules">กติกา</button><button data-do="quit">ออก</button></header>
+<div id="pls"></div><div id="tb"><ul id="log" aria-live="polite"></ul><div id="show"></div><div id="ctl"></div></div><section id="hd"></section></main>
+<dialog id="rules"><h2>กติกา</h2><ul>
+<li><b>ชนะ:</b> เริ่มตาของตัวเองโดยมีการ์ดในมือ 10 ใบพอดี ไม่ขาด ไม่เกิน พอใครครบ 10 เกมจะประกาศให้ทุกคนรู้ และทุกคนมีเวลาหนึ่งรอบเพื่อหยุดเขา</li>
+<li><b>เริ่มเกม:</b> แจกคนละ 3 ใบ</li>
+<li><b>ตาของคุณ:</b> วางกับดักคว่ำได้ 1 ใบถ้าต้องการ (มีค้างได้ไม่เกิน 3) จากนั้นเลือก<b>จั่ว 1 ใบ</b> หรือ<b>เล่นการ์ดแอ็กชัน 1 ใบ</b></li>
+<li><b>กับดัก:</b> ใบทั่วไปทำงานเองเมื่อมีคนเข้าเงื่อนไข ส่วนใบที่เขียนว่า “กดจับเอง” ให้คอยฟังและดูเพื่อน พอมีคนพลาดก็กด<b>จับได้!</b> แล้วเลือกคนนั้น กดได้แม้ไม่ใช่ตาคุณ</li>
+<li><b>ถามทั้งวง:</b> ทุกคนตอบใช่หรือไม่ใช่ตามจริง ใครโกหกให้เพื่อนจัดการกันเอง</li>
+<li><b>ชี้ตัวและโชว์สด:</b> คนเล่นชี้คนที่ตรงที่สุดในวง หรือแสดงให้คนอื่นตัดสิน ถ้าเสียงผ่านถึงครึ่งถือว่าผ่าน</li>
+<li><b>แก้เกม:</b> ใช้ได้ตอนที่คุณโดนการ์ดของคนอื่น เกมจะถามให้เอง มินิเกม ถามทั้งวง โชว์สด และการ์ดเปลี่ยนกฎแก้ไม่ได้</li>
+<li><b>ใกล้เก็บร้าน:</b> ตั้งแต่รอบที่ 8 จั่วทีละ 2 ใบ และเริ่มตาด้วย 9 ใบขึ้นไปก็ชนะ</li>
+<li>การ์ดที่ถูกหยิบหรือถูกทิ้งเพราะโดนแกล้ง สุ่มจากในมือเสมอ</li></ul>
+<form method="dialog"><button class="btn">เข้าใจแล้ว</button></form><h2 style="margin-top:18px">การ์ดทั้งหมด</h2><div id="allc"></div></dialog>
+<div id="toast" role="status" hidden></div>
+
+<script type="module">
+import{C,WIN,RUSH,ok10,usable,RP}from'./game.js';
+{
+
+
+/* ภาพวาดบนการ์ด */
+const F=(x,y,r,m=0,c='#c4682a')=>{const e=r*.32,k=r*.17,s=Math.max(1.2,r*.1);return`<g transform="translate(${x} ${y})"><circle r="${r}" fill="${c}"/><path d="M${r*.75} ${-r*.66}A${r} ${r} 0 0 1 ${-r*.6} ${r*.8}A${r*1.2} ${r*1.2} 0 0 0 ${r*.75} ${-r*.66}" fill="#3b0d14" opacity=".22"/><ellipse cx="${-r*.4}" cy="${-r*.6}" rx="${r*.22}" ry="${r*.12}" fill="#fff" opacity=".6"/>`+
+ (m===4?`<path d="M${-e-k} ${-k}l${k*2} ${k*2}m0 ${-k*2}l${-k*2} ${k*2}M${e-k} ${-k}l${k*2} ${k*2}m0 ${-k*2}l${-k*2} ${k*2}" stroke="#3b0d14" stroke-width="${s}"/>`:`<circle cx="${-e}" r="${k*1.5}" fill="#fff"/><circle cx="${e}" r="${k*1.5}" fill="#fff"/><circle cx="${-e+(m===2?k*.7:0)}" r="${k*.8}" fill="#3b0d14"/><circle cx="${e+(m===2?k*.7:0)}" r="${k*.8}" fill="#3b0d14"/>`)+
+ (m===2?`<path d="M${-e-k*1.6} ${-k*2.4}l${k*3} ${k*1.4}M${e+k*1.6} ${-k*2.4}l${-k*3} ${k*1.4}" stroke="#3b0d14" stroke-width="${s*1.4}"/>`:'')+
+ (m===1?`<ellipse cy="${r*.52}" rx="${r*.18}" ry="${r*.26}" fill="#3b0d14"/>`:`<path d="M${-r*.34} ${m>2?r*.6:r*.4}Q0 ${m>2?r*.28:r*.85} ${r*.34} ${m>2?r*.6:r*.4}" fill="none" stroke="#3b0d14" stroke-width="${s*1.3}" stroke-linecap="round"/>`)+'</g>'};
+const L=(d,c='#8a5a2b',w=4)=>`<path d="${d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,S=(d,c)=>`<path d="${d}" fill="${c}"/>`;
+const DOG=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})">${S('M-18 6h30v16h-5v-8h-16v8h-6z','#8f5a34')}${S('M6-12h18l8 9-4 7H8z','#a96c3f')}${S('M7-12l-5 12 8-3z','#5c3418')}${L('M-18 7l-9-10','#8f5a34',4)}<circle cx="19" cy="-5" r="2" fill="#3b0d14"/><circle cx="31" cy="-3" r="2.500" fill="#3b0d14"/></g>`;
+const HAND=(x,y,c='#e9b083')=>`<g transform="translate(${x} ${y})">${S('M0-6h26v14H0c-8 0-12-3-12-7s4-7 12-7z',c)}${L('M-10-2h-9M-10 3h-8',c,5)}${S('M22-8h12v18H22z','#1667b8')}</g>`;
+const DROP=(x,y)=>S(`M${x} ${y}c5 7 5 11 0 11s-5-4 0-11z`,'#1667b8');
+const ART={
+ d2:()=>L('M10 58 90 22')+F(34,47,13)+F(60,35,13)+HAND(78,14),
+ d3:()=>S('M12 40h76l-9 24H21z','#1667b8')+F(32,34,13)+F(68,34,13,1)+F(50,22,14),
+ steal:()=>F(32,40,20,1)+L('M44 34 92 14')+HAND(74,20)+S('M44 34l-9 3 7 4z','#3b0d14'),
+ dump:()=>S('M20 26l58-14 3 8-58 14z','#9aa5ad')+F(28,54,10,1)+F(52,48,11,1)+F(76,56,10,1)+L('M40 34v5M64 28v6','#d8281c',3),
+ swap:()=>F(24,40,16,1)+F(76,40,16,2,'#d9923a')+L('M36 16c10-9 20-9 28 0m0 0v-8m0 8h-8M64 62c-10 7-20 7-28 0m0 0v7m0-7h8','#d8281c',3.5),
+ sweep:()=>S('M52 26h36v22H52z','#1667b8')+S('M58 14h14l6 12H54z','#7fb4e6')+`<circle cx="60" cy="50" r="7" fill="#3b0d14"/><circle cx="82" cy="50" r="7" fill="#3b0d14"/>`+S('M62 8h8v6h-8z','#d8281c')+F(26,42,15,1)+L('M4 36h6M2 44h8M4 52h6','#3b0d14',2.5),
+ rain:()=>S('M20 24c-8-14 14-20 20-12 8-10 28-6 28 4 14-2 16 14 4 14H26c-4 0-6-2-6-6z','#8b99a5')+DROP(20,34)+DROP(38,32)+DROP(80,34)+DROP(66,33)+F(52,53,13,3),
+ party:()=>F(50,34,20,0)+S('M36 18 52 0l10 16z','#d8281c')+F(18,54,10,0,'#d9923a')+F(82,54,10,0,'#d9923a')+L('M12 14l4 5M86 12l-5 6M78 28h5M16 30h5','#1667b8',4),
+ pass:()=>`<ellipse cx="50" cy="42" rx="40" ry="18" fill="#a4552a"/><ellipse cx="50" cy="38" rx="40" ry="18" fill="#d8894a"/>`+F(26,32,11,4)+F(74,32,11,4)+F(50,46,12,1)+L('M10 14c22-14 58-14 80 0m0 0l-2-9m2 9-9 1','#d8281c',3.500),
+ dice:()=>S('M20 30h34l-5 32H25z','#d8281c')+S('M18 24h38v8H18z','#fff')+L('M30 14c-4 5 4 6 0 10M42 12c-4 5 4 6 0 11','#0d7a74',3)+S('M64 30h26v26H64z','#fffaf0')+[70,77,84].map((x,i)=>`<circle cx="${x}" cy="${36+i*7}" r="2.800" fill="#d8281c"/>`).join('')+F(37,46,9,2,'#ff7a5c'),
+ seven:()=>L('M4 40h92')+[14,26,38,50,62,74,86].map((x,i)=>F(x,40,7.500,i%3)).join('')+L('M30 18c12-9 28-9 40 0m0 0l-1-8m1 8-8 1','#0d7a74',3.500),
+ extra:()=>S('M56 26h26l-4 38H60z','#fff')+S('M57.500 38h23l-1.500 16H59.500z','#6b3a1c')+L('M64 18c-3 4 3 5 0 8M74 16c-3 4 3 5 0 9','#6b3a1c',2.500)+F(30,40,19,1)+L('M8 20l5 5M30 10v6M50 18l-4 4','#d8281c',3),
+ bin:()=>S('M54 26h34l-4 38H58z','#0d7a74')+S('M50 18h42v8H50z','#064b47')+F(26,50,13,0)+L('M10 28a16 16 0 0 1 30 0','#d8281c',3)+L('M25 26v-8','#d8281c',3),
+ rps:()=>F(20,44,15,2)+F(80,44,15,2,'#d9923a')+`<circle cx="42" cy="30" r="9" fill="#e9b083"/>`+L('M38 26v8M42 25v9M46 26v8','#b27346',2)+L('M60 34l-4-14M62 34l6-14','#e9b083',5)+`<circle cx="61" cy="36" r="7" fill="#e9b083"/>`,
+ vote:()=>F(50,40,17,3)+HAND(80,24)+HAND(80,52)+`<g transform="translate(100 0) scale(-1 1)">${HAND(80,24)+HAND(80,52)}</g>`,
+ tTen:()=>DOG(34,40,1.2)+`<circle cx="80" cy="20" r="14" fill="#fff"/>`+L('M80 20V10M80 20l7 4','#d8281c',3)+F(76,54,10,1),
+ tNear:()=>F(44,38,22,1,'#e0552a')+S('M62 30c14-2 24-10 26-22 6 20-8 34-24 32z','#d8281c')+S('M84 10l8-8 2 4-6 7z','#0d7a74')+DROP(16,14)+DROP(10,34),
+ tThief:()=>S('M12 12h28v14H12z','#fffaf0')+`<circle cx="40" cy="19" r="6" fill="#3b0d14"/><circle cx="41" cy="18" r="2" fill="#d8281c"/>`+L('M20 26v12H8','#8b99a5',4)+DOG(60,44,1.3),
+ tHit:()=>F(34,46,14,2)+F(68,30,24,2,'#a8321f')+L('M50 8c10-8 28-8 36 0','#3b0d14',7),
+ tDraw:()=>S('M0 0h100v24H0z','#3b0d14')+S('M42 20h16v26H42z','#e9b083')+L('M43 46v9M50 46v11M57 46v9','#e9b083',5)+F(20,52,11,1)+F(80,52,11,1),
+ tBig:()=>F(50,38,27,4)+L('M50 12l-5 9 8 6-6 8','#fffaf0',3)+L('M10 14l8 6M90 14l-8 6M8 50h9M92 50h-9','#d8281c',4),
+ tCtr:()=>F(50,38,20,3)+S('M24 32h12v18H24zM64 32h12v18H64z','#e9b083')+L('M18 14h16M66 14h16','#d8281c',4),
+ tLow:()=>L('M20 60 80 16')+F(36,48,9,3)+S('M58 48h30l-4 16H62z','#8b99a5')+L('M73 48V24','#5a3417',4),
+ block:()=>F(38,40,19,2)+S('M64 24h24v32H64z','#fff')+L('M70 24c0-12 12-12 12 0','#0d7a74',3)+L('M60 16l32 46','#d8281c',6),
+ dodge:()=>S('M8 60h84v6H8z','#064b47')+`<g transform="rotate(-90 48 42)">${F(48,42,19,4)}</g>`+L('M74 20c6-8 14-2 8 4M86 10c3-5 9-1 5 3','#fff',3),
+ mirror:()=>S('M54 6h32v56H54z','#8a5a2b')+S('M59 11h22v46H59z','#e6fbff')+F(26,38,17,2)+`<g transform="translate(140 0) scale(-1 1)">${F(70,36,9,1)}</g>`+L('M44 22l8 4M44 54l8-4','#d8281c',3)};
+const TEE=(c,x=62)=>S(`M${x-14} 22l8-6h16l8 6 10 8-7 9-6-4v27h-24V35l-6 4-7-9z`,c)+S(`M${x-4} 16h12l-6 7z`,'#3b0d14');
+Object.assign(ART,{
+ rev:()=>F(50,38,17,2)+L('M22 48a30 26 0 0 1 8-32m0 0l-10 1m10-1l1 10M78 28a30 26 0 0 1-8 32m0 0l10-1m-10 1l-1-10','#d8281c',4),
+ jail:()=>S('M46 44h48c-2 22-46 22-48 0z','#1667b8')+`<circle cx="58" cy="40" r="7" fill="#e6fbff"/><circle cx="70" cy="36" r="9" fill="#e6fbff"/><circle cx="83" cy="40" r="6" fill="#e6fbff"/>`+F(25,40,17,3),
+ lock:()=>F(26,42,16,1)+S('M54 32h34v28H54z','#d8281c')+L('M60 32v-8c0-16 22-16 22 0v8','#3b0d14',5)+`<circle cx="71" cy="44" r="4" fill="#fffaf0"/>`+L('M71 46v7','#fffaf0',4),
+ mute:()=>F(50,40,24,2)+S('M30 46h40v11H30z','#fffaf0')+L('M38 48l6 7m0-7l-6 7M56 48l6 7m0-7l-6 7','#d8281c',3),
+ noCtr:()=>F(24,42,15,1)+S('M50 28h40l-4 36H54z','#0d7a74')+L('M60 28c0-18 20-18 20 0','#064b47',4)+HAND(64,24),
+ noTrap:()=>S('M20 52q30-34 60 0z','#8b99a5')+L('M24 52l6-8 6 8 6-8 6 8 6-8 6 8 6-8 6 8','#3b0d14',3)+`<circle cx="50" cy="38" r="26" fill="none" stroke="#d8281c" stroke-width="6"/>`+L('M32 20l36 36','#d8281c',6),
+ echo:()=>F(74,36,12,0,'#e9b083')+F(56,38,15,0,'#d9923a')+F(32,42,19,0)+L('M58 14c12-8 24-4 28 4m0 0l2-9m-2 9l-9-1','#0d7a74',4),
+ stare:()=>F(20,38,18,2)+F(80,38,18,2,'#d9923a')+L('M42 34h4M50 34h4M58 34h2M42 42h4M50 42h4M58 42h2','#d8281c',4),
+ toss:()=>F(20,46,14,2)+F(82,46,14,1,'#e58ba5')+L('M34 34c10-22 26-22 36-6m0 0l1-9m-1 9l-9-2','#d8281c',4)+S('M44 26h12v16H44z','#fffaf0'),
+ rShirt:()=>F(24,42,15,0)+TEE('#d8281c',66)+L('M44 12l4 5M92 12l-4 4','#0d7a74',4),
+ rBad:()=>F(22,42,15,1)+TEE('#fffaf0',66)+`<circle cx="62" cy="42" r="6" fill="#d8281c"/><circle cx="73" cy="52" r="4" fill="#d8281c"/>`+L('M36 30l14 6','#d8281c',4),
+ rGlass:()=>F(50,38,25,0)+`<g fill="#e6fbff" fill-opacity=".6" stroke="#1667b8" stroke-width="4"><circle cx="41" cy="37" r="10"/><circle cx="61" cy="37" r="10"/></g>`+L('M31 34l-8-4M71 34l8-4','#1667b8',4),
+ rBatt:()=>S('M54 10h32v52H54z','#3b0d14')+S('M58 16h24v38H58z','#fffaf0')+S('M62 44h16v7H62z','#d8281c')+F(28,42,17,3),
+ rDish:()=>S('M8 48h84v16H8z','#8b99a5')+[0,1,2].map(i=>`<ellipse cx="66" cy="${44-i*8}" rx="${22-i*2}" ry="6" fill="#fffaf0" stroke="#1667b8" stroke-width="2"/>`).join('')+F(24,34,14,3),
+ rBed:()=>S('M6 46h88v14H6zM6 26h6v38H6z','#8a5a2b')+S('M14 36h22v11H14z','#fffaf0')+F(36,34,13,4)+S('M42 34h52v14H42z','#1667b8'),
+ rCup:()=>S('M56 24h28l-4 40H60z','#e98a3c')+S('M54 20h32v6H54z','#fffaf0')+L('M72 22l8-18','#d8281c',4)+F(28,42,17,0),
+ rPet:()=>F(26,42,16,0)+S('M56 30l4-14 8 8h10l8-8 4 14v18c0 16-34 16-34 0z','#8b99a5')+`<circle cx="66" cy="38" r="3" fill="#3b0d14"/><circle cx="80" cy="38" r="3" fill="#3b0d14"/>`+L('M69 46q4 5 8 0M50 42h8M88 42h8','#3b0d14',2),
+ rBorn:()=>S('M18 36h64v26H18z','#e58ba5')+S('M18 36h64v9q-8 8-16 0-8 8-16 0-8 8-16 0-8 8-16 0z','#fffaf0')+L('M34 36V22M66 36V22','#0d7a74',4)+F(50,24,13,0)+DROP(34,9)+DROP(66,9),
+ rFeet:()=>DOG(24,42,1.1)+S('M62 36h16l14 10v8H60z','#d8281c')+S('M60 54h32v5H60z','#fffaf0')+L('M54 34l8 8','#8a5a2b',3),
+ rLate:()=>S('M0 0h100v70H0z','#2b2350')+S('M82 8a14 14 0 1 0 8 24 12 12 0 0 1-8-24z','#ffdf8a')+F(42,42,21,3)+L('M31 47q4 4 8 0M46 47q4 4 8 0','#5a1836',3),
+ pHair:()=>S('M28 34c0-30 44-30 44 0l6 32H62V36H38v30H22z','#3b0d14')+F(50,36,17,0)+HAND(88,40).replace('scale','scale'),
+ pLoud:()=>F(30,38,19,1)+S('M50 30l22-14v44L50 46z','#1667b8')+L('M80 26q6 12 0 24M88 18q10 20 0 40','#d8281c',4),
+ pSlow:()=>S('M20 50c0-34 52-34 52 0z','#0d7a74')+S('M26 50h10v10H26zM56 50h10v10H56z','#8aa83a')+F(80,42,12,4,'#8aa83a')+L('M34 32l8 14M54 28l-6 18','#064b47',3),
+ pQuiet:()=>F(44,38,22,0)+S('M40 44h9v22h-9z','#e9b083')+L('M74 20h12l-12 12h12','#1667b8',3),
+ sAnimal:()=>F(34,42,19,1)+S('M16 28l4-16 12 10zM52 28l-4-16-12 10z','#c4682a')+L('M62 30q8 10 0 20M72 24q12 16 0 32M82 18q16 22 0 44','#d8281c',4),
+ sSell:()=>F(28,42,17,0)+S('M54 34h36v28H54z','#8a5a2b')+S('M50 20h44l4 14H46z','#d8281c')+S('M61 20h11l1 14H59zM83 20h11l4 14H85z','#fffaf0')+L('M12 16l5 7M28 10v8','#0d7a74',4),
+ mLaugh:()=>F(50,38,25,0)+S('M36 44h28c-2 16-26 16-28 0z','#3b0d14')+DROP(22,26)+DROP(78,26),
+ mRude:()=>F(38,40,21,2)+S('M46 48c16 0 30-8 36-26 6 22-14 38-36 34z','#d8281c')+S('M80 14l8-6 2 5-6 9z','#0d7a74'),
+ mName:()=>F(28,46,15,1)+S('M44 8h48v30H62l-10 10V38h-8z','#fffaf0')+L('M54 18h28M54 27h18','#d8281c',4),
+ mPing:()=>S('M36 8h28v54H36z','#3b0d14')+F(50,34,11,1)+L('M26 18q-8 14 0 30M74 18q8 14 0 30','#d8281c',4)+`<circle cx="64" cy="10" r="7" fill="#d8281c"/>`,
+ mRush:()=>S('M20 62c-6-22 12-22 10-44 16 8 14 20 22 14 4-12-2-18-2-26 22 12 34 34 28 56z','#d8281c')+F(50,48,15,1,'#5a2a14'),
+ mHuh:()=>F(50,38,23,3)+F(26,38,8,1,'#d9923a')+F(74,38,8,1,'#d9923a'),
+ mEat:()=>F(40,40,23,2)+S('M52 44l14-6 3 9-15 4z','#3b0d14')+L('M58 46l36-12')+F(78,39,8,3,'#d9923a'),
+ mStand:()=>S('M52 34h32v7H52zM54 41h5v23h-5zM78 41h5v23h-5zM78 10h6v26h-6z','#1667b8')+F(28,30,16,1)+L('M20 48l-4 14M36 48l4 14M50 20l8-6','#8a5a2b',4)});
+ART.pHair=()=>S('M28 34c0-30 44-30 44 0l6 32H62V36H38v30H22z','#3b0d14')+F(50,36,17,0);
+/* END ART */
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const COL=['#c4682a','#e58ba5','#8aa83a','#5a9bd0','#e3b23c','#a57bc4'];
+const face=(i,m=0)=>`<svg viewBox="-22 -22 44 44" aria-hidden="true">${F(0,0,20,m,COL[i%6])}</svg>`;
+const TY={a:'แอ็กชัน',t:'กับดัก',c:'แก้เกม'};
+const tag=c=>['rev','lock','mute'].includes(c)?'<em>เปลี่ยนกฎ</em>':C[c].m?'<em>กดจับเอง</em>':C[c].ask?'<em>ถามทั้งวง</em>':C[c].any?'<em>ชี้ตัว</em>':C[c].show?'<em>โชว์สด</em>':'',inner=c=>`${tag(c)}<svg class="ar" viewBox="0 0 100 70" aria-hidden="true">${ART[c]()}</svg><span class="bx"><strong>${C[c].n}</strong><span>${C[c].d}</span></span>`;
+const kd=c=>`<div class="k ${C[c].k}">${inner(c)}</div>`;
+$('hero').innerHTML=L('M4 226 516 96','#8a5a2b',12)+F(110,196,58,1)+F(222,168,60,2,'#d9923a')+F(336,140,58,0)+F(440,112,52,1,'#e58ba5')+L('M64 122l-12-26M100 116V88M136 120l12-24','#d8281c',9)+S('M404 74c14-34 50-40 76-24-6 14-34 26-76 24z','#0d7a74')+S('M176 196c30 26 70 20 92-14 6 40-14 40-18 62-3 14-14 12-15 0-1-14-10-14-16-2-6 14-20 8-18-6 2-16-18-18-25-40z','#d8281c');
+$('allc').innerHTML=['a','t','c'].map(t=>`<h3>${TY[t]}</h3><div class="all">${Object.keys(C).filter(c=>C[c].k===t).map(kd).join('')}</div>`).join('');
+const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{return null}};
+const me='me';let sid;try{sid=sessionStorage.getItem('st-id')}catch{}if(!/^[a-f0-9]{32}$/.test(sid||''))sid=[...crypto.getRandomValues(new Uint8Array(16))].map(b=>b.toString(16).padStart(2,'0')).join('');try{sessionStorage.setItem('st-id',sid)}catch{}
+let g=null,room=null,code='',ws=null,sel=-1,aimg=false,idleT=0,idle=false,lastN='',tt=0;
+const toast=s=>{$('toast').textContent=s;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,4200)};
+$('nn').value=store('st-name')||'';
+const seat=()=>g.p.findIndex(p=>p.id===me),mine=()=>g&&g.ph!=='end'&&g.p[g.who].id===me;
+
+let pick='';
+const catches=V=>{const m=[...new Set(V.tr.filter(c=>C[c].m))];if(!m.includes(pick))pick='';return m.length?`<div class="catch">${m.map(c=>`<div><span><b>${C[c].n}</b> ${C[c].d}</span>${pick===c?g.p.map((q,i)=>q===V?'':`<button class="btn" data-do="call" data-i="${i}">${esc(q.name)}</button>`).join('')+'<button class="btn" data-do="nopick">ยังไม่มีใคร</button>':`<button class="btn" data-do="catch" data-t="${c}">จับได้!</button>`}</div>`).join('')}</div>`:''};
+function render(){
+ if(!g)return;const w=g.who,p=g.p[w],my=mine(),end=g.ph==='end',vi=seat(),V=g.p[vi],kb=$('ctl').contains(document.activeElement);
+ const vh=V?V.h:[];if(sel>=vh.length||!my)sel=-1;const sc=sel>=0?vh[sel]:null;if(!sc)aimg=false;
+ $('rcode').innerHTML='ห้อง <b>'+esc(code)+'</b>';
+ $('pls').innerHTML=g.p.map((q,i)=>{const n=q.h.length;return`<div class="pl${i===w&&!end?' on':''}${ok10(g,n)?' ten':''}">${face(i,end?(i===g.win?0:3):ok10(g,n)?1:n<3?3:0)}<div><b style="display:block">${esc(q.name)}</b><small>${q.id===me?'คุณ ':q.on===false?'หลุด ':q.away?'ไม่อยู่ ':''}${q.skip?'โดนข้ามตา ':''}กับดัก ${q.tr.length}</small></div><span class="ct">${n}/10</span><div class="sk" aria-hidden="true">${'<i></i>'.repeat(Math.min(n,10))+'<i class="x"></i>'.repeat(Math.max(0,Math.min(4,n-10)))}</div></div>`}).join('');
+ const nm=i=>esc(g.p[i]?.name);$('rnd').textContent=g.r>=RUSH?'9 ใบขึ้นไปชนะ':'รอบ '+g.r;
+ $('show').innerHTML=(g.show?`<figure>${kd(g.show.c)}<figcaption>${nm(g.show.by)}${g.show.tg>=0?' ใส่ '+nm(g.show.tg):''}</figcaption></figure>`:`<figure><div class="k bk"><svg viewBox="-24 -24 48 48">${F(0,0,22,1,'#ffc526')}</svg></div><figcaption>เหลือในกอง ${g.deck.length} ใบ</figcaption></figure>`)+g.hits.slice(-1).map(h=>`<figure>${kd(h.c)}<figcaption>กับดักของ ${nm(h.o)} โดน ${nm(h.x)}</figcaption></figure>`).join('');
+ const rl=[(g.dir||1)<0?'เล่นย้อนทิศ':'',(g.lock??-1)>=0?'ห้ามใครชนะจนถึงตา '+g.p[g.lock]?.name:'',(g.mute??-1)>=0?'ห้ามแก้เกมจนถึงตา '+g.p[g.mute]?.name:''].filter(Boolean);
+ $('log').innerHTML=(rl.length&&!end?`<li class="rl">กฎตอนนี้: ${esc(rl.join(' และ '))}</li>`:'')+g.log.map(s=>`<li>${esc(s)}</li>`).join('');
+ const A=(a,t,c='')=>`<button class="btn ${c}" data-a='${JSON.stringify(a)}'>${t}</button>`,who=(k,all,f='tg')=>g.p.map((q,i)=>i===w&&!all?'':A({...k,[f]:i},esc(q.name)+' ('+q.h.length+')')).join('');
+ let h='';
+ if(end)h=`<p class="t">${nm(g.win)} ชนะ!</p><p>เริ่มตาด้วย ${g.p[g.win].h.length} ใบ${g.p[g.win].h.length===WIN?'พอดีเป๊ะ':' ในช่วงใกล้เก็บร้าน'}</p>${V?'<button class="btn" data-do="again">เล่นอีกตา</button>':''}`;
+ else if(!my)h=`<p class="t">รอ ${esc(p.name)}</p><p>${{turn:'กำลังเลือกว่าจะทำอะไร…',react:'กำลังคิดว่าจะแก้เกมไหม…',rps:'กำลังเลือกค้อน กระดาษ กรรไกร…',vote:'กำลังโหวต…',claim:'กำลังตอบ: '+esc(g.pend?.q||'')}[g.ph]}</p>`+(idle&&V?'<button class="btn" data-do="skip">ข้ามตานี้</button>':'');
+ else if(g.ph==='rps')h=`<p class="t">${esc(p.name)} ออกอะไรดี</p><div class="opts">${RP.map((n,v)=>A({k:'rps',v},n)).join('')}</div>`;
+ else if(g.ph==='claim'){const c=C[g.pend.c];h=g.pend.c==='stare'?`<p class="t">${esc(g.pend.q)}</p><p>มองกล้องหรือมองหน้ากัน นับ 3 แล้วเริ่มจ้อง ใครกะพริบก่อนเสีย 3 ใบ</p><div class="opts">${A({k:'claim',v:1},'ฉันกะพริบก่อน')}${A({k:'claim',v:0},'เขากะพริบก่อน','ghost')}</div>`:c.ask?`<p class="t">${esc(g.pend.q)}</p><p>ถ้าใช่ คุณจะได้${c.y>0?'จั่ว':'ทิ้ง'} ${Math.abs(c.y)} ใบ ตอบตามจริงนะ เพื่อนดูอยู่</p><div class="opts">${A({k:'claim',v:1},'ใช่')}${A({k:'claim',v:0},'ไม่ใช่','ghost')}</div>`:`<p class="t">${nm(g.pend.by)} ต้อง${esc(g.pend.q)}</p><p>ดูโชว์ให้จบก่อนตัดสิน</p><div class="opts">${A({k:'claim',v:1},'ผ่าน')}${A({k:'claim',v:0},'ไม่ผ่าน','ghost')}</div>`}
+ else if(g.ph==='vote')h=`<p class="t">ใครกินไม่จ่าย?</p><p>${esc(p.name)} โหวต คนโดนมากสุดทิ้ง 2 ใบ</p><div class="opts">${who({k:'vote'},1,'v')}</div>`;
+ else if(g.ph==='react'){h=`<p class="t">${nm(g.pend.by)} เล่น “${C[g.pend.c].n}” ใส่คุณ!</p><p>${C[g.pend.c].d}</p><div class="opts">${p.h.map((c,i)=>usable(g.pend.c,c)&&p.h.indexOf(c)===i?A({k:'ctr',i},'ใช้ '+C[c].n):'').join('')}${A({k:'no'},'ยอมโดน','ghost')}</div>`}
+ else if(aimg)h=`<p class="t">${C[sc].any?C[sc].d:C[sc].n+' ใส่ใคร'}</p><div class="opts">${who({k:'play',i:sel},C[sc].any)}<button class="btn ghost" data-do="un">ย้อน</button></div>`;
+ else{const act=sc&&C[sc].k==='a',tp=sc&&C[sc].k==='t',ok=tp&&!g.placed&&!g.acted&&p.tr.length<3;
+  h=`<p class="t">ตาของ ${esc(p.name)}</p><p>${sc?C[sc].n+': '+C[sc].d+(tp&&!ok?' (ตอนนี้วางเพิ่มไม่ได้)':C[sc].k==='c'?' ใช้ได้ตอนโดนเล่นใส่เท่านั้น':''):g.acted?'เล่นแอ็กชันเพิ่มได้อีก '+g.left+' ใบ':'แตะการ์ดเพื่อเล่น หรือจั่วจากกอง'}</p><div class="opts">${act?(C[sc].tg?'<button class="btn" data-do="aim">เล่นใบนี้</button>':A({k:'play',i:sel},'เล่นใบนี้')):''}${ok?A({k:'trap',i:sel},'วางคว่ำเป็นกับดัก'):''}${g.acted?A({k:'done'},'จบตา','ghost'):A({k:'draw'},'จั่ว '+(g.r>=RUSH?2:1)+' ใบ',sc?'ghost':'')}</div>`}
+ $('ctl').innerHTML=h;if(kb)$('ctl').querySelector('button')?.focus();
+ const sx=$('hand')?.scrollLeft||0;
+ $('hd').innerHTML=!V?'<p class="note">คุณกำลังดูเกมนี้ในฐานะผู้ชม</p>':`<h3>การ์ดของ ${esc(V.name)} ${vh.length} ใบ<small>${V.tr.length?'กับดักที่วางไว้: '+V.tr.map(c=>C[c].n).join(', '):''}</small></h3>${!end?catches(V):''}<div id="hand">${vh.map((c,i)=>`<button class="k ${C[c].k}${i===sel?' sel':''}${my&&g.ph==='turn'&&C[c].k==='c'?' dim':''}" data-c="${i}" aria-pressed="${i===sel}">${inner(c)}</button>`).join('')||'<p class="veil">มือว่าง จั่วก่อนเลย</p>'}</div>`;
+ if($('hand'))$('hand').scrollLeft=sx;
+ const key=g.n+g.id+p.on;if(lastN!==key){lastN=key;idle=false;clearTimeout(idleT);if(!my&&!end)idleT=setTimeout(()=>{idle=true;render()},p.away||p.on===false?6000:40000)}
+}
+function run(a){sel=-1;aimg=false;send({t:'act',a})}
+function view(v){$('home').hidden=v!=='home';$('game').hidden=v!=='game'}
+function home(){const w=ws;ws=null;w?.close();clearTimeout(idleT);clearTimeout(reT);g=null;room=null;code='';if(location.hash)history.replaceState(null,'',location.pathname);view('home');$('forms').hidden=false;$('lobby').hidden=true}
+
+/* เชื่อมต่อห้อง: เซิร์ฟเวอร์เป็นคนเดินเกม หน้านี้แค่ส่งคำสั่งและวาดสถานะที่ได้กลับมา */
+let reT=0,tries=0,pong=0;
+const send=m=>{if(ws?.readyState===1)ws.send(JSON.stringify(m));else toast('กำลังต่อกลับเข้าห้อง รอสักครู่')};
+function open(c,name,create){const w=new WebSocket((location.protocol==='https:'?'wss://':'ws://')+location.host+'/ws/'+c);ws=w;code=c;pong=Date.now();
+ w.onopen=()=>w.send(JSON.stringify({t:'hello',id:sid,name,create:!!create}));
+ w.onmessage=e=>{if(w!==ws)return;pong=Date.now();if(e.data==='pong')return;const m=JSON.parse(e.data);
+  if(m.t==='taken')return open(newCode(),name,true);
+  if(m.t==='err'){toast(m.m);if(m.fatal)home();return}
+  if(m.t!=='state')return;create=false;tries=0;if(location.hash!=='#'+c)history.replaceState(null,'','#'+c);room=m.room;
+  if(room.g){const fresh=$('game').hidden;const o=g;g=room.g;if(!o||o.id!==g.id||o.who!==g.who||o.ph!==g.ph){sel=-1;aimg=false}if(fresh){view('game');scrollTo(0,0)}render()}else{g=null;lobby()}};
+ w.onclose=()=>{if(w!==ws)return;clearTimeout(reT);if(tries===2)toast('หลุดจากห้อง กำลังต่อกลับ…');reT=setTimeout(()=>w===ws&&open(c,name,create),Math.min(8000,500*2**tries++))}}
+setInterval(()=>{if(ws?.readyState!==1)return;if(Date.now()-pong>50000)ws.close();else ws.send('ping')},20000);
+const newCode=()=>[...crypto.getRandomValues(new Uint8Array(4))].map(b=>'ABCDEFGHJKMNPQRSTUVWXYZ'[b%23]).join('');
+function lobby(){view('home');$('forms').hidden=true;$('lobby').hidden=false;const host=room.host===me;
+ $('lobby').innerHTML=`<h2>รหัสห้อง</h2><div class="code">${esc(code)}</div><p class="note" style="margin:0">ส่งลิงก์ให้เพื่อน หรือบอกรหัสนี้ก็ได้ เล่นได้ 2–6 คน</p><button class="btn alt" data-do="copy" style="margin-top:10px">คัดลอกลิงก์ห้อง</button><ul class="seats">${room.seats.slice(0,6).map((s,i)=>`<li>${face(i)}<b>${esc(s.name)}</b>${s.id===me?' (คุณ)':s.on===false?' (หลุด)':''}</li>`).join('')}</ul><div class="row">${host?`<button class="btn" data-do="go"${room.seats.length<2?' disabled':''}>เริ่มเกม</button>`:'<p style="margin:0">รอเจ้าของห้องกดเริ่ม…</p>'}<button class="btn ghost" data-do="leave">ออกจากห้อง</button></div>`}
+const nick=i=>{const v=$(i).value.trim();if(!v){toast('ใส่ชื่อก่อนนะ');$(i).focus();return''}store('st-name',v);return v};
+const DO={
+ rules(){$('rules').showModal();$('rules').scrollTop=0},quit(){home()},aim(){aimg=true;render()},un(){aimg=false;render()},
+ async copy(){const u=location.origin+location.pathname+'#'+code;try{await navigator.clipboard.writeText(u);toast('คัดลอกแล้ว วางส่งให้เพื่อนได้เลย')}catch{toast(u)}},
+ create(){const n=nick('nn');if(n)open(newCode(),n,true)},
+ join(){const c=$('rc').value.trim().toUpperCase();if(!/^[A-Z]{4}$/.test(c))return toast('รหัสห้องเป็นตัวอักษรอังกฤษ 4 ตัว');const n=nick('nn');if(n)open(c,n)},
+ go(){send({t:'go'})},again(){send({t:'again'})},skip(){send({t:'skip'})},leave(){send({t:'leave'});home()},
+ catch(b){pick=b.dataset.t;render()},nopick(){pick='';render()},
+ call(b){send({t:'call',c:pick,tg:+b.dataset.i});pick=''}
+};
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+ if(d.c!==undefined){if(mine()&&g.ph==='turn'){sel=sel===+d.c?-1:+d.c;aimg=false;render()}return}
+ if(d.a){if(mine())run(JSON.parse(d.a));return}
+ if(d.do){b.disabled=true;try{await DO[d.do](b)}catch(x){toast('ทำรายการไม่สำเร็จ ลองอีกครั้ง')}finally{if(b.isConnected)b.disabled=false}}});
+$('rc').addEventListener('keydown',e=>{if(e.key==='Enter')$('bjoin').click()});
+const m0=/^#([A-Z]{4})$/i.exec(location.hash);if(m0){$('rc').value=m0[1].toUpperCase();$('nn').focus()}
+}
+</script></body></html>
