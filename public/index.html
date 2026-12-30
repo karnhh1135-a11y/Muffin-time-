@@ -2,7 +2,7 @@
 <html lang="th"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>สิบไม้พอดี</title>
-<meta name="description" content="เกมการ์ดป่วนของทีมล่ามโรงพยาบาล เล่นออนไลน์ 2–6 คน">
+<meta name="description" content="เกมการ์ดป่วนของทีมล่ามโรงพยาบาล เล่นออนไลน์ 2–10 คน">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M2 11L3 1l5 4h4l5-4 1 10a8 8 0 0 1-16 0z' fill='%23e8893a'/%3E%3Ccircle cx='7' cy='10' r='1.500'/%3E%3Ccircle cx='13' cy='10' r='1.500'/%3E%3Cpath d='M9 13h2l-1 1.500z' fill='%23b5304c'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sriracha&family=Mitr:wght@300;400;500;600&display=swap">
 <style>
@@ -43,6 +43,7 @@ input,select{display:block;width:100%;min-height:46px;margin-top:4px;padding:8px
 @media(max-width:600px){.ab{padding:12px;gap:9px}.ab>.k{zoom:.8}.ab .own{padding:9px 6px;gap:8px}.ab .cs{flex-wrap:nowrap;overflow-x:auto;justify-content:safe center;gap:8px;padding-bottom:4px}.ab .cs .k{zoom:.86}.ab .cs>div{flex:none}.k.big{zoom:1.05}}
 .ab .mini{min-height:44px;text-decoration:underline}
 .wl{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center}.wl figure{margin:0;display:grid;justify-items:center;font-size:14px;color:var(--soft)}.wl b{color:var(--ink)}.wl svg{width:52px;height:50px;opacity:.45}.wl .ok{color:#0d7a74;font-weight:600}.wl .ok svg{opacity:1}
+@media(max-width:600px){#pls.many{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}#pls.many .pl{grid-template-columns:24px minmax(0,1fr);padding:4px 6px;font-size:14px}#pls.many .pl svg{width:24px;height:24px}#pls.many .ct{grid-column:1/-1;font-size:18px;line-height:1.2}#pls.many .sk{display:none}#pls.many small{overflow:hidden;text-overflow:ellipsis}}
 #cur{display:grid;gap:6px;margin-top:8px}#cur:empty{display:none}.cz{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;background:#3b1d5c;color:#fff;border-radius:14px;padding:6px 12px}.cz.me{background:#d8281c}.cz svg{width:40px;height:40px;flex:none}.cz p{margin:0;flex:1 1 190px;line-height:1.35}.cz small{display:block;opacity:.8;font-size:13px}.cz .btn{background:#ffc526;color:#3b0d14;box-shadow:0 3px 0 #a36a00}
 .trs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.trs>div{display:flex;gap:8px;align-items:center;background:#5a1836;color:#fff;border-radius:12px;padding:5px 8px 5px 5px}
 .see{display:flex;gap:8px;align-items:center;min-height:46px;font-weight:600;text-align:left}.see i{width:32px;height:44px;border-radius:6px;background:repeating-linear-gradient(45deg,#d8281c 0 5px,#b01c12 5px 10px);box-shadow:0 0 0 2px #fffaf0;flex:none}.trs .btn{background:#ffc526;color:#3b0d14;box-shadow:0 3px 0 #a36a00;padding:6px 14px}
@@ -59,7 +60,7 @@ input,select{display:block;width:100%;min-height:46px;margin-top:4px;padding:8px
 @media(max-width:760px){#home .in{grid-template-columns:minmax(0,1fr);gap:14px}#hero{max-height:170px}}
 </style>
 <main id="home"><div class="awn"></div><div class="in">
-<section><h1>สิบไม้พอดี</h1><p class="lead">เกมการ์ดป่วนของทีมล่ามโรงพยาบาล ใครเริ่มตาโดยมีการ์ดในมือ 10 ใบพอดี ชนะทันที ปัญหาคือเพื่อนร่วมเวรทุกคนจะไม่ยอม เล่นออนไลน์ 2–6 คน เปิดกล้องคุยกันไปด้วยจะสนุกที่สุด</p><svg id="hero" viewBox="0 0 520 260" role="img" aria-label="แมวล่ามสามตัวนั่งถือการ์ดหลังโต๊ะ"></svg></section>
+<section><h1>สิบไม้พอดี</h1><p class="lead">เกมการ์ดป่วนของทีมล่ามโรงพยาบาล ใครเริ่มตาโดยมีการ์ดในมือ 10 ใบพอดี ชนะทันที ปัญหาคือเพื่อนร่วมเวรทุกคนจะไม่ยอม เล่นออนไลน์ 2–10 คน เปิดกล้องคุยกันไปด้วยจะสนุกที่สุด</p><svg id="hero" viewBox="0 0 520 260" role="img" aria-label="แมวล่ามสามตัวนั่งถือการ์ดหลังโต๊ะ"></svg></section>
 <section class="card"><div id="forms">
 <div><div><label>ชื่อของคุณ<input id="nn" maxlength="14" autocomplete="off" placeholder="เช่น นัท"></label><button class="btn" data-do="create" id="bcreate">สร้างห้องใหม่</button><div class="row" style="margin-top:18px"><label style="margin:0">รหัสห้อง<input id="rc" maxlength="4" autocomplete="off" autocapitalize="characters" placeholder="4 ตัว"></label><button class="btn alt" data-do="join" id="bjoin">เข้าห้อง</button></div><p class="note">ถ้าหลุดจากเกม ใส่รหัสและชื่อเดิมเพื่อกลับเข้าที่นั่ง</p></div></div>
 <div class="row" style="margin-top:16px"><button class="btn ghost" data-do="rules">ดูกติกา</button></div></div>
@@ -419,6 +420,7 @@ function render(){
  if(g.ph==='end'&&!popping)winner();else if(g.ph!=='end')$('win').hidden=true;const my=mine(),w=my?seat():g.who,p=g.p[w],wt=waiting(g),end=g.ph==='end',vi=seat(),V=g.p[vi],kb=$('ctl').contains(document.activeElement);
  const vh=V?V.h:[];if(sel>=vh.length||!my)sel=-1;const sc=sel>=0?vh[sel]:null;if(!sc)aimg=false;
  $('rcode').innerHTML='ห้อง <b>'+esc(code)+'</b>';
+ $('pls').classList.toggle('many',g.p.length>6);
  $('pls').innerHTML=g.p.map((q,i)=>{const n=q.h.length;return`<div class="pl${wt.includes(i)?' on':''}${ok10(g,n)?' ten':''}">${face(q,end?(i===g.win?0:3):ok10(g,n)?1:n<3?3:0)}<div><b style="display:block">${esc(q.name)}</b><small>${q.id===me?'คุณ ':q.on===false?'หลุด ':q.away?'ไม่อยู่ ':''}${q.skip?'โดนข้ามตา ':''}กับดัก ${q.tr.length}</small></div><span class="ct">${n}/10</span><div class="sk" aria-hidden="true">${'<i></i>'.repeat(Math.min(n,10))+'<i class="x"></i>'.repeat(Math.max(0,Math.min(4,n-10)))}</div></div>`}).join('');
  const nm=i=>esc(g.p[i]?.name);$('rnd').textContent=g.r>=RUSH?'9 ใบขึ้นไปชนะ':'รอบ '+g.r;
  $('cur').innerHTML=end?'':(g.curses||[]).map(z=>{const mineZ=z.by===vi,on=z.on.includes(vi);return`<div class="cz${on?' me':''}">${face(g.p[z.on[0]],3)}<p><b>${C[z.c].tg?nm(z.on[0]):'ทุกคนยกเว้น '+nm(z.by)}</b> ${esc(C[z.c].z)}<small>จนถึงตา ${nm(z.by)}</small></p>${mineZ?z.on.map(i=>`<button class="btn" data-do="fail" data-u="${+z.u}" data-i="${i}">${C[z.c].tg?'พลาดแล้ว!':nm(i)+' พลาด'}</button>`).join(''):''}</div>`}).join('');
@@ -468,7 +470,7 @@ const newCode=()=>[...crypto.getRandomValues(new Uint8Array(4))].map(b=>'ABCDEFG
 function lobby(){view('home');$('win').hidden=true;$('ask').hidden=true;pops=[];closePop();if($('peek').open)$('peek').close();$('forms').hidden=true;$('lobby').hidden=false;const host=room.host===me,my=room.seats.find(s=>s.id===me),fk=document.activeElement?.dataset?.k;
  $('lobby').innerHTML=(room.last?`<div class="last">${face(room.last)}<span>ผู้ชนะตาที่แล้ว<b>${esc(room.last.name)}</b></span></div>`:'')+`<div class="rc"><div><h2>รหัสห้อง</h2><div class="code">${esc(code)}</div></div><button class="btn alt" data-do="copy">คัดลอกลิงก์ห้อง</button></div>
  <ul class="seats">${room.seats.map((s,i)=>`<li>${face(s,s.on===false?3:0)}<b>${esc(s.name)}</b><span>${s.id===me?'คุณ':s.on===false?'หลุด':''}${s.wins?` ชนะ ${s.wins} ตา`:''}</span>${host&&s.on===false?`<button class="kick" data-do="kick" data-i="${i}">เอาออก</button>`:''}</li>`).join('')}</ul>`+
- (my?`<h3>ตัวละครของคุณ</h3><div class="pick">${HAT.map((h,i)=>`<button data-do="look" data-k="f${i}" data-f="${i}" aria-pressed="${my.f===i}" aria-label="${h[0]}" title="${h[0]}">${face({c:my.c,f:i})}</button>`).join('')}</div><h3>สี</h3><div class="pick col">${COL.map((c,i)=>{const t=room.seats.some(s=>s!==my&&s.c===i);return`<button data-do="look" data-k="c${i}" data-c2="${i}" aria-pressed="${my.c===i}" aria-label="${CN[i]}${t?' มีคนใช้แล้ว':''}" title="${CN[i]}"${t?' disabled':''} style="--s:${c}"></button>`}).join('')}</div>`:room.seats.length<6?'<button class="btn" data-do="sit">เข้าร่วมตาหน้า</button>':'<p class="note">ห้องเต็มแล้ว คุณเป็นผู้ชม</p>')+
+ (my?`<h3>ตัวละครของคุณ</h3><div class="pick">${HAT.map((h,i)=>`<button data-do="look" data-k="f${i}" data-f="${i}" aria-pressed="${my.f===i}" aria-label="${h[0]}" title="${h[0]}">${face({c:my.c,f:i})}</button>`).join('')}</div><h3>สี</h3><div class="pick col">${COL.map((c,i)=>{const t=room.seats.some(s=>s!==my&&s.c===i);return`<button data-do="look" data-k="c${i}" data-c2="${i}" aria-pressed="${my.c===i}" aria-label="${CN[i]}${t?' มีคนใช้แล้ว':''}" title="${CN[i]}"${t?' disabled':''} style="--s:${c}"></button>`}).join('')}</div>`:room.seats.length<10?'<button class="btn" data-do="sit">เข้าร่วมตาหน้า</button>':'<p class="note">ห้องเต็มแล้ว คุณเป็นผู้ชม</p>')+
  `<div class="row" style="margin-top:18px">${host?`<button class="btn" data-do="go"${room.seats.length<2?' disabled':''}>เริ่มเกม</button>`:'<p style="margin:0">รอเจ้าของห้องกดเริ่ม…</p>'}<button class="btn ghost" data-do="leave">ออกจากห้อง</button></div>`;
  if(fk)$('lobby').querySelector(`[data-k="${fk}"]`)?.focus()}
 /* จบตา: ประกาศผู้ชนะ แล้วพาทุกคนกลับห้องรอ */
