@@ -3,7 +3,7 @@ import { DurableObject } from "cloudflare:workers";
 import { C, has, newGame, act, waiting } from "../public/game.js";
 
 const COLORS = 10, FACES = 10; // จำนวนสีและตัวละครให้เลือก ต้องตรงกับ COL และ HAT ใน index.html
-const MAX = 6, DAY = 864e5, num = v => (Number.isInteger(v) ? v : -1);
+const MAX = 10, DAY = 864e5, num = v => (Number.isInteger(v) ? v : -1);
 const KINDS = ["play", "trap", "draw", "done", "ctr", "no", "rps", "vote", "claim"];
 
 export default {
@@ -23,7 +23,7 @@ export class Room extends DurableObject {
   }
 
   fetch() {
-    if (this.ctx.getWebSockets().length >= 20) return new Response("ห้องเต็ม", { status: 503 });
+    if (this.ctx.getWebSockets().length >= 30) return new Response("ห้องเต็ม", { status: 503 });
     const [client, server] = Object.values(new WebSocketPair());
     this.ctx.acceptWebSocket(server);
     return new Response(null, { status: 101, webSocket: client });
