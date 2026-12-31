@@ -21,7 +21,7 @@ const C={
  extra:{k:'a',q:2,n:'กาแฟแก้วที่ห้า',d:'เล่นแอ็กชันเพิ่มได้อีก 2 ใบ ในตานี้'},
  bin:{k:'a',q:2,n:'กู้ไฟล์จากถังขยะ',d:'หยิบ 2 ใบ ล่าสุดที่เพิ่งถูกทิ้ง (ยกเว้นกาแฟ)'},
  rps:{k:'a',q:4,tg:1,n:'จังเก้นหาคนรับเคส',d:'เป่ายิ้งฉุบกับ 1 คน ผู้แพ้ให้ผู้ชนะ 3 ใบ'},
- vote:{k:'a',q:3,n:'ใครรับเคสห้าโมงเย็น',d:'ทุกคนโหวต คนโดนมากสุด ทิ้ง 2 ใบ'},
+ vote:{k:'a',q:3,vq:'ใครควรรับเคสห้าโมงเย็น?',vr:'รับเคสไป',n:'ใครรับเคสห้าโมงเย็น',d:'ทุกคนโหวต คนโดนมากสุด ทิ้ง 2 ใบ'},
  stare:{k:'a',q:2,tg:1,duel:'กะพริบก่อน',how:'มองหน้ากัน นับ 3 แล้วเริ่มจ้อง',n:'จ้องตากันหน่อย',d:'แข่งจ้องตากับ 1 คน ใครกะพริบก่อนให้อีกฝ่าย 3 ใบ'},
  // เปลี่ยนกฎ
  rev:{k:'a',q:2,n:'ตารางเปลี่ยนอีกแล้ว',d:'กลับทิศการเล่น แล้วคุณจั่ว 1 ใบ'},
@@ -31,6 +31,17 @@ const C={
  noCtr:{k:'a',q:2,tg:1,n:'ลืมดิกไว้ที่บ้าน',d:'เลือก 1 คน ทิ้งการ์ดแก้เกมทุกใบในมือ'},
  noTrap:{k:'a',q:2,n:'วันนี้มีอบรม',d:'ทุกคนทิ้งกับดักทุกใบในมือ'},
  echo:{k:'a',q:3,n:'รบกวนแปลซ้ำอีกรอบ',d:'ทำซ้ำแอ็กชันใบล่าสุด เป้าหมายสุ่ม'},
+ // กฎใหม่: ru=ช่องของกฎ กฎช่องเดียวกันใบใหม่ทับใบเก่า มีผลกับทุกคนจนกว่าจะโดนทับหรือล้าง
+ ruWin8:{k:'a',q:2,ru:'win',rt:'ชนะที่ 8 ใบ',n:'วันนี้เลิกเร็ว',d:'กฎใหม่: ชนะที่ 8 ใบพอดี แทน 10 ใบ'},
+ ruWin12:{k:'a',q:2,ru:'win',rt:'ชนะที่ 12 ใบ',n:'โอทีทั้งทีม',d:'กฎใหม่: ชนะที่ 12 ใบพอดี แทน 10 ใบ'},
+ ruDraw:{k:'a',q:2,ru:'draw',rt:'จั่วเพิ่มอีก 1 ใบ',n:'บริษัทขึ้นเงินเดือน',d:'กฎใหม่: ทุกครั้งที่เลือกจั่ว ได้เพิ่มอีก 1 ใบ'},
+ ruMust:{k:'a',q:2,ru:'draw',rt:'มีแอ็กชันต้องเล่น ห้ามจั่ว',n:'ห้ามอู้งาน',d:'กฎใหม่: ถ้ามีแอ็กชันในมือต้องเล่น ห้ามเลือกจั่ว'},
+ ruTwo:{k:'a',q:2,ru:'play',rt:'เล่นแอ็กชันได้ตาละ 2 ใบ',n:'คนน้อยงานสองเท่า',d:'กฎใหม่: ทุกคนเล่นแอ็กชันได้ตาละ 2 ใบ'},
+ ruShow:{k:'a',q:2,ru:'trap',rt:'กับดักทุกใบต้องหงาย',n:'องค์กรโปร่งใส',d:'กฎใหม่: กับดักที่หมอบไว้ ทุกคนมองเห็นหมด'},
+ ruHelp:{k:'a',q:2,ru:'turn',rt:'เริ่มตาด้วย 0–3 ใบ จั่วฟรี 2',n:'สวัสดิการพนักงาน',d:'กฎใหม่: ใครเริ่มตาด้วย 0–3 ใบ จั่ว 2 ใบ ฟรี'},
+ ruTax:{k:'a',q:2,ru:'turn',rt:'เริ่มตาด้วย 7 ใบขึ้นไป เสียภาษี 1',n:'หักภาษี ณ ที่จ่าย',d:'กฎใหม่: ใครเริ่มตาด้วย 7 ใบขึ้นไปแต่ยังไม่ชนะ ทิ้ง 1 ใบ'},
+ ruOwn:{k:'a',q:4,ru:'own',n:'หัวหน้าออกกฎเอง',d:'พิมพ์กฎของคุณเองให้ทั้งวงทำตาม ใครฝ่าฝืน ทิ้ง 2 ใบ'},
+ ruClear:{k:'a',q:2,n:'กลับไปใช้คู่มือเดิม',d:'ล้างกฎใหม่ กฎพิเศษ และคำสาปทั้งหมด แล้วคุณจั่ว 2 ใบ'},
  // ถามทั้งวง: ask=คำถาม y=จำนวนใบสำหรับคนตอบใช่ (+จั่ว -ทิ้ง)
  rShirt:{k:'a',q:3,ask:'มีของสี#ติดตัวอยู่ไหม (เสื้อ ปากกา สายคล้องบัตร ก็ได้)',y:2,n:'สีมงคลประจำเวร',d:'สุ่มสี ใครมีของสีนั้นติดตัว จั่ว 2 ใบ'},
  rBad:{k:'a',q:2,ask:'มีของสี#ติดตัวอยู่ไหม (เสื้อ ปากกา สายคล้องบัตร ก็ได้)',y:-2,n:'สีกาลกิณีประจำเวร',d:'สุ่มสี ใครมีของสีนั้นติดตัว ทิ้ง 2 ใบ'},
@@ -49,11 +60,15 @@ const C={
  rMask:{k:'a',q:3,ask:'ตอนนี้ใส่แมสก์อยู่ไหม',y:-2,n:'ใต้แมสก์ยิ้มอยู่ใช่ไหม',d:'คนที่ใส่แมสก์อยู่ ทิ้ง 2 ใบ'},
  rSnack:{k:'a',q:2,give:1,ask:'มีขนมหรือลูกอมอยู่กับตัวไหม',y:-1,n:'ขอขนมกินหน่อย',d:'คนที่มีขนมหรือลูกอมอยู่กับตัว ให้การ์ดคุณคนละ 1 ใบ'},
  rOlder:{k:'a',q:2,give:1,ask:'ทำงานที่นี่มานานกว่าคนเล่นไหม',y:-1,n:'รุ่นพี่เลี้ยงน้อง',d:'คนที่ทำงานมานานกว่าคุณ ให้การ์ดคุณคนละ 1 ใบ'},
+ rIsan:{k:'a',q:2,ask:'เป็นคนอีสานไหม ถ้าใช่ อธิบายที: #',y:-2,lb:'อธิบายที: ',n:'คนอีสาน อธิบายที',d:'คนอีสานทุกคน ทิ้ง 2 ใบ แล้วอธิบายเรื่องที่สุ่มได้ให้วงฟัง'},
+ rSouth:{k:'a',q:2,ask:'เป็นคนใต้ไหม ถ้าใช่ อธิบายที: #',y:-2,lb:'อธิบายที: ',n:'คนใต้ อธิบายที',d:'คนใต้ทุกคน ทิ้ง 2 ใบ แล้วอธิบายเรื่องที่สุ่มได้ให้วงฟัง'},
+ rBkk:{k:'a',q:2,ask:'เป็นคนกรุงเทพไหม ถ้าใช่ อธิบายที: #',y:-2,lb:'อธิบายที: ',n:'คนกรุงเทพ อธิบายที',d:'คนกรุงเทพทุกคน ทิ้ง 2 ใบ แล้วอธิบายเรื่องที่สุ่มได้ให้วงฟัง'},
+ rNorth:{k:'a',q:2,ask:'เป็นคนเหนือไหม ถ้าใช่ อธิบายที: #',y:-2,lb:'อธิบายที: ',n:'คนเหนือ อธิบายที',d:'คนเหนือทุกคน ทิ้ง 2 ใบ แล้วอธิบายเรื่องที่สุ่มได้ให้วงฟัง'},
  rLateIn:{k:'a',q:2,ask:'วันนี้เข้างานสายไหม',y:-2,n:'รถติดครับหัวหน้า',d:'คนที่วันนี้เข้างานสาย ทิ้ง 2 ใบ'},
  // ชี้ตัวแบบสุ่มโจทย์: pk=คำถาม สุ่มก่อนแล้วคนเล่นค่อยชี้
  pMost:{k:'a',q:3,any:1,pk:'ใครเข้าสาขา # บ่อยที่สุด',y:2,n:'เจ้าถิ่นประจำสาขา',d:'สุ่มสาขา ชี้คนที่เข้าบ่อยที่สุด เขาจั่ว 2 ใบ'},
  pLeast:{k:'a',q:3,any:1,pk:'ใครเข้าสาขา # น้อยที่สุด',y:-2,n:'หลงทางในสาขา',d:'สุ่มสาขา ชี้คนที่เข้าน้อยที่สุด เขาทิ้ง 2 ใบ'},
- pFar:{k:'a',q:3,tg:1,any:1,y:-2,n:'บ้านไกลเหมือนอยู่คนละจังหวัด',d:'ชี้คนที่บ้านไกลที่สุด เขาทิ้ง 2 ใบ'},
+ pFar:{k:'a',q:3,vq:'ใครบ้านไกลที่สุด?',vr:'บ้านไกลสุด',n:'บ้านไกลเหมือนอยู่คนละจังหวัด',d:'ทุกคนโหวตว่าใครบ้านไกลที่สุด คนโดนมากสุด ทิ้ง 2 ใบ'},
  pNear:{k:'a',q:2,tg:1,any:1,give:1,y:-2,n:'บ้านใกล้มาสายทำไม',d:'ชี้คนที่บ้านใกล้ที่สุด คุณหยิบ 2 ใบ จากเขา'},
  pOt:{k:'a',q:2,tg:1,any:1,y:3,n:'โอทีจนยามจำหน้าได้',d:'ชี้คนที่ OT บ่อยสุดเดือนนี้ เขาจั่ว 3 ใบ'},
  pAl:{k:'a',q:2,tg:1,any:1,y:-2,n:'ลาไปเที่ยวอีกแล้ว',d:'ชี้คนที่ใช้ AL เยอะสุดเดือนนี้ เขาทิ้ง 2 ใบ'},
@@ -119,18 +134,21 @@ const C={
  toss:{k:'c',q:3,n:'ฝากเวรถัดไปนะ',d:'ส่งผลการ์ดไปให้คนถัดไปแทน'},
  mirror:{k:'c',q:4,n:'แปลกลับให้เลย',d:'สะท้อนการหยิบ สั่งทิ้ง หรือข้ามตา กลับไปที่คนเล่น'}};
 // โจทย์สุ่ม แทนที่ # ในการ์ด เพิ่มหรือแก้ได้ตามใจ
+// กฎตัวอย่างของการ์ด “หัวหน้าออกกฎเอง”
+const OWN=['ก่อนเล่นการ์ดต้องพูดว่า “ขออนุญาตค่ะ/ครับ”','ห้ามไขว่ห้าง','เล่นการ์ดแล้วต้องขอบคุณคนข้าง ๆ','ห้ามพูดชื่อสาขา'];
 const POOL={
+ rIsan:['คำท้องถิ่นที่คนอื่นฟังไม่ออก','ของกินบ้านเราที่ต้องลองสักครั้ง','ที่เที่ยวที่คนนอกไม่ค่อยรู้จัก','เรื่องที่คนที่อื่นเข้าใจบ้านเราผิด','ของฝากที่ควรซื้อกลับ','สิ่งที่คิดถึงที่สุดเวลาไกลบ้าน'],
  sSing:['รัก','คิดถึง','ฝน','ดาว','หัวใจ','ฟ้า','ทะเล','พระจันทร์','เหงา','เพื่อน','กลับบ้าน','น้ำตา','ความฝัน','รอ','คืนนี้','ลืม','เจ็บ','โทร','กาแฟ','รถ','ยิ้ม','ลม','หนาว','แฟน','เวลา','ขอโทษ','ตา','มือ','พรุ่งนี้','แมว'],
  pMost:['SKV','SMH','MPH','BGH','DYM','BMH'],
  rShirt:['ดำ','ขาว','แดง','น้ำเงินหรือฟ้า','เขียว','ชมพู','เทา','เหลืองหรือส้ม']};
-POOL.rBad=POOL.rShirt;POOL.pLeast=POOL.pMost;POOL.sDare=POOL.sDuel=POOL.sAll=POOL.sSing;
+POOL.rBad=POOL.rShirt;POOL.pLeast=POOL.pMost;POOL.rSouth=POOL.rBkk=POOL.rNorth=POOL.rIsan;POOL.sDare=POOL.sDuel=POOL.sAll=POOL.sSing;
 // คนที่ต้องโชว์
 const performer=d=>C[d.c].tg?d.tg:d.by;
-const WIN=10,RUSH=8,ok10=(g,n)=>g.r>=RUSH?n>=9:n===WIN,has=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
+const WIN=10,RUSH=8,rule=(g,k)=>(g.rules||[]).find(z=>C[z.c].ru===k)?.c||'',goal=g=>({ruWin8:8,ruWin12:12}[rule(g,'win')]||WIN),ok10=(g,n)=>g.r>=RUSH?n>=goal(g)-1:n===goal(g),has=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
 const R=n=>Math.floor(Math.random()*n);
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=R(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
 const newGame=seats=>{const deck=shuf(Object.keys(C).flatMap(k=>Array(C[k].q).fill(k)));
- return{id:'g'+Date.now().toString(36)+R(1e6),n:0,p:seats.map((s,i)=>({name:s.name,id:s.id||'',c:s.c??i,f:s.f??0,away:false,h:deck.splice(0,5),tr:[],ten:false,low:false})),t:0,who:0,ph:'turn',r:1,left:1,acted:false,placed:false,deck,disc:[],pend:null,show:null,hits:[],seen:[],curses:[],dir:1,lock:-1,mute:-1,last:'',k:0,log:[{w:0,tg:-1,v:'ได้เริ่มก่อน',x:[]}],win:-1}};
+ return{id:'g'+Date.now().toString(36)+R(1e6),n:0,p:seats.map((s,i)=>({name:s.name,id:s.id||'',c:s.c??i,f:s.f??0,away:false,h:deck.splice(0,5),tr:[],ten:false,low:false})),t:0,who:0,ph:'turn',r:1,left:1,acted:false,placed:false,deck,disc:[],pend:null,show:null,hits:[],seen:[],curses:[],rules:[],dir:1,lock:-1,mute:-1,last:'',k:0,log:[{w:0,tg:-1,v:'ได้เริ่มก่อน',x:[]}],win:-1}};
 // บันทึก: rec เปิดรายการใหม่ {w:คนทำ c:การ์ด tg:เป้าหมาย o:เจ้าของกับดัก v:ข้อความ} ส่วน say ต่อผลลัพธ์ใต้รายการล่าสุด
 const rec=(g,e)=>{g.seq=(g.seq||1)+1;g.log=[{w:-1,tg:-1,...e,q:g.seq,x:[]},...g.log].slice(0,14)};
 // ผลของมินิเกมและการ์ดถามทั้งวง: ต่อท้ายรายการของการ์ดใบนั้น r=ข้อมูลไว้วาดผลกลางจอ
@@ -149,12 +167,14 @@ const watch=(g,q)=>{for(let z=0;z<40;z++){
   for(let d=1;d<g.p.length;d++){const o=(x+d)%g.p.length;if(own!==undefined&&o!==own)continue;const j=g.p[o].tr.indexOf(t);if(j<0)continue;
    g.p[o].tr.splice(j,1);g.disc.push(t);TR[t](g,x,o);g.hits.push({c:t,o,x});rec(g,{w:x,c:t,o});break}}};
 const step=(g,i)=>(i+(g.dir||1)+g.p.length)%g.p.length;
-const tick=g=>{g.t=step(g,g.t);g.k=(g.k||0)+1;if(g.k%g.p.length===0&&++g.r===RUSH)rec(g,{hot:1,v:'ใกล้เลิกงานแล้ว! จากนี้จั่วทีละ 2 ใบ และมี 9 ใบขึ้นไปก็ชนะ'});if(g.lock===g.t)g.lock=-1;if(g.mute===g.t)g.mute=-1;
+const tick=g=>{g.t=step(g,g.t);g.k=(g.k||0)+1;if(g.k%g.p.length===0&&++g.r===RUSH)rec(g,{hot:1,v:'ใกล้เลิกงานแล้ว! จากนี้จั่วทีละ 2 ใบ และมี '+(goal(g)-1)+' ใบขึ้นไปก็ชนะ'});if(g.lock===g.t)g.lock=-1;if(g.mute===g.t)g.mute=-1;
  for(const z of (g.curses||[]).filter(z=>z.by===g.t))if(z.on.length===1&&C[z.c].tg){draw(g,z.on[0],1);rec(g,{w:z.on[0],c:z.c,ok:1})}
  g.curses=(g.curses||[]).filter(z=>z.by!==g.t)};
-const next=g=>{for(tick(g);g.p[g.t].skip;tick(g)){g.p[g.t].skip=false;rec(g,{w:g.t,v:'ติดเคสยาว โดนข้ามตา'})}g.who=g.t;g.ph='turn';g.left=1;g.acted=g.placed=false;g.pend=null;const p=g.p[g.t],n=p.h.length;
+const next=g=>{for(tick(g);g.p[g.t].skip;tick(g)){g.p[g.t].skip=false;rec(g,{w:g.t,v:'ติดเคสยาว โดนข้ามตา'})}g.who=g.t;g.ph='turn';g.left=rule(g,'play')?2:1;g.acted=g.placed=false;g.pend=null;const p=g.p[g.t],n=p.h.length;
  if(ok10(g,n)&&(g.lock??-1)>=0)rec(g,{w:g.t,v:'ควรจะชนะ แต่ตอนนี้ห้ามใครชนะ'});else if(ok10(g,n)){g.ph='end';g.win=g.t;rec(g,{w:g.t,hot:1,v:'เริ่มตาด้วย '+n+' ใบ ชนะ!'});return}
- watch(g,n>=7&&n<WIN?[['tNear',g.t]]:[])};
+ const ru=rule(g,'turn');if(ru==='ruHelp'&&n<4){draw(g,g.t,2);rec(g,{w:g.t,v:'ได้สวัสดิการ จั่วฟรี 2 ใบ'})}
+ if(ru==='ruTax'&&n>=7&&!ok10(g,n)){lose(g,g.t,1);rec(g,{w:g.t,v:'โดนหักภาษี ทิ้ง 1 ใบ'})}
+ const m=p.h.length;watch(g,m>=7&&m<goal(g)&&m<10?[['tNear',g.t]]:[])};
 const after=(g,q)=>{watch(g,q);g.pend=null;if(g.left>0){g.ph='turn';g.who=g.t}else next(g)};
 const pay=(g,i,k)=>k>0?draw(g,i,k):lose(g,i,-k);
 const aim=(g,c,by,tg)=>C[c].any?(C[c].y<0&&tg!==by?[tg]:[]):C[c].z?(C[c].tg?[tg]:[]):({steal:1,dump:1,swap:1,sweep:1,steal3:1,stealTop:1,even:1,stealTrap:1,jail:1,noCtr:1}[c]?[tg]:c==='rain'||c==='stealAll'?g.p.map((_,i)=>i).filter(i=>i!==by):[]);
@@ -162,6 +182,7 @@ const usable=(c,m)=>{const x=C[c];if(C[m].k!=='c')return false;if(x.any&&x.y>0)r
  return(m!=='mirror'&&m!=='toss')||['steal','steal3','dump','jail'].includes(c)||!!x.any||!!x.z};
 // ใครมีสิทธิ์แก้เกมใบนี้: ปกติคือคนที่โดน ส่วนการ์ดชี้ให้จั่ว คนอื่นแย่งได้
 const asks=(g,c,by,tg)=>(g.mute??-1)>=0?[]:(C[c].any&&C[c].y>0?g.p.map((_,i)=>(by+i)%g.p.length).filter(i=>i!==tg):aim(g,c,by,tg)).filter(i=>g.p[i].h.some(m=>usable(c,m)));
+const setRule=(g,z)=>{const old=(g.rules||[]).find(x=>C[x.c].ru===C[z.c].ru);g.rules=[...(g.rules||[]).filter(x=>x!==old),{...z,u:g.seq}];if(old&&old.c!==z.c)say(g,'แทนกฎเดิม “'+C[old.c].n+'”')};
 const resolve=g=>{const{c,by,tg,ex}=g.pend,q=[],P=g.p,me=P[by],on=aim(g,c,by,tg).filter(i=>!ex.includes(i));let k;
  if(C[c].any&&C[c].give&&!ex.includes(tg)){if(tg!==by&&take(g,by,tg,-C[c].y))q.push(['tThief',by,tg])}
  else if(C[c].any&&!ex.includes(tg)){if(pay(g,tg,C[c].y)>2&&C[c].y>2&&tg===by)q.push(['tBig',by]);if(C[c].y>0)q.push(['tLucky',tg])}
@@ -184,6 +205,8 @@ const resolve=g=>{const{c,by,tg,ex}=g.pend,q=[],P=g.p,me=P[by],on=aim(g,c,by,tg)
  if(c==='extra')g.left+=2;
  if(c==='rev'){g.dir=-(g.dir||1);draw(g,by,1)}
  if(c==='jail'&&on.length){P[tg].skip=true;say(g,P[tg].name+' จะถูกข้ามตาถัดไป')}
+ if(C[c].ru&&c!=='ruOwn')setRule(g,{c,by});
+ if(c==='ruClear'){g.rules=[];g.curses=[];g.lock=g.mute=-1;g.dir=1;draw(g,by,2);say(g,'กลับไปใช้กติกาปกติทั้งหมด')}
  if(c==='lock')g.lock=by;if(c==='mute')g.mute=by;
  const shed=(i,t)=>{const x=P[i].h.filter(m=>C[m].k===t);P[i].h=P[i].h.filter(m=>C[m].k!==t);g.disc.push(...x);return x.length};
  if(c==='noCtr'&&on.length)say(g,P[tg].name+' ทิ้งการ์ดแก้เกม '+shed(tg,'c')+' ใบ');
@@ -193,12 +216,14 @@ const resolve=g=>{const{c,by,tg,ex}=g.pend,q=[],P=g.p,me=P[by],on=aim(g,c,by,tg)
  after(g,q)};
 const RP=['ค้อน','กระดาษ','กรรไกร'];
 // คนที่เกมกำลังรอคำตอบ: โหวต ถามทั้งวง ตัดสินโชว์ และเป่ายิ้งฉุบ ตอบพร้อมกันได้
+const mustPlay=(g,p)=>rule(g,'draw')==='ruMust'&&p.h.some(c=>C[c]?.k==='a');
 const waiting=g=>g.ph==='end'?[]:['claim','vote','rps'].includes(g.ph)&&g.pend?.ask?g.pend.ask:[g.who];
 const act=(g,a)=>{const w=a.w!==undefined&&waiting(g).includes(a.w)?a.w:g.who,p=g.p[w];if(g.ph==='end')return g;
  if(a.k==='skip'){const m=g.ph;for(const i of [...waiting(g)]){if(g.ph!==m)break;const q=g.p[i];rec(g,{w:i,v:'ไม่ตอบ เลยโดนข้าม'+(m==='turn'?'ตา':'')});
-   act(g,{w:i,...(m==='turn'?{k:g.acted?'done':'draw'}:m==='react'?{k:'no'}:m==='claim'?{k:'claim',v:0}:m==='rps'?{k:'rps',v:R(3)}:{k:'vote',v:(i+1+R(g.p.length-1))%g.p.length})});q.away=true;if(m==='react'||m==='pick'||m==='turn')break}return g}
- if(a.k!=='call'&&a.k!=='fail')p.away=false;
+   act(g,{w:i,...(m==='turn'?{k:g.acted?'done':'draw',force:1}:m==='write'?{k:'write',txt:OWN[R(OWN.length)]}:m==='react'?{k:'no'}:m==='claim'?{k:'claim',v:0}:m==='rps'?{k:'rps',v:R(3)}:{k:'vote',v:(i+1+R(g.p.length-1))%g.p.length})});q.away=true;if(m==='react'||m==='pick'||m==='turn'||m==='write')break}return g}
+ if(a.k!=='call'&&a.k!=='fail'&&a.k!=='broke')p.away=false;
  g.n++;if(g.ph==='turn'){g.hits=[]}
+ if(a.k==='broke'){const z=(g.rules||[]).find(z=>z.u===a.u&&z.txt&&z.by===a.by);if(!z||!g.p[a.tg]||a.tg===a.by)return g;const n=lose(g,a.tg,2);rec(g,{w:a.tg,hot:1,v:'ฝ่าฝืนกฎ “'+z.txt+'” ทิ้ง '+n+' ใบ'});watch(g,[]);return g}
  if(a.k==='fail'){const z=(g.curses||[]).find(z=>z.u===a.u&&z.by===a.by&&z.on.includes(a.tg));if(!z)return g;g.curses=g.curses.filter(x=>x!==z);
   const n=take(g,z.by,a.tg,3);rec(g,{w:a.tg,c:z.c,o:z.by,no:1});say(g,g.p[z.by].name+' หยิบไป '+n+' ใบ');watch(g,n?[['tThief',z.by,a.tg]]:[]);return g}
  if(a.k==='call'){g.seen=[...(g.seen||[]),a.x].slice(-40);const o=g.p.findIndex(q=>q.id===a.by),v=g.p[a.tg],j=o<0?-1:g.p[o].tr.indexOf(a.c);
@@ -207,7 +232,7 @@ const act=(g,a)=>{const w=a.w!==undefined&&waiting(g).includes(a.w)?a.w:g.who,p=
  let c=p.h[a.i];
  if(g.ph==='turn'){
   if(a.k==='trap'&&!g.placed&&!g.acted&&c&&C[c].k==='t'&&p.tr.length<3){p.h.splice(a.i,1);p.tr.push(c);g.placed=true;g.show=null;rec(g,{w,v:'วางกับดักคว่ำไว้ 1 ใบ'});watch(g,[['tPlace',w]])}
-  else if(a.k==='draw'&&!g.acted){const n=p.h.length;const k=g.r>=RUSH?2:1;draw(g,w,k);g.left=0;g.show=null;rec(g,{w,v:'จั่ว '+k+' ใบ'});after(g,n>=6?[['tDraw',w]]:[])}
+  else if(a.k==='draw'&&!g.acted&&(a.force||!mustPlay(g,p))){const n=p.h.length;const k=(g.r>=RUSH?2:1)+(rule(g,'draw')==='ruDraw'?1:0);draw(g,w,k);g.left=0;g.show=null;rec(g,{w,v:'จั่ว '+k+' ใบ'});after(g,n>=6?[['tDraw',w]]:[])}
   else if(a.k==='done'&&g.acted){g.left=0;after(g,[])}
   else if(a.k==='play'&&c&&C[c].k==='a'&&(!C[c].tg||(g.p[a.tg]&&(a.tg!==w||C[c].any)))){
    p.h.splice(a.i,1);g.disc.push(c);g.left--;g.acted=true;let tg=C[c].tg?a.tg:-1;g.show={c,by:w,tg};
@@ -218,11 +243,13 @@ const act=(g,a)=>{const w=a.w!==undefined&&waiting(g).includes(a.w)?a.w:g.who,p=
    g.last=c;g.pend={c,by:w,tg,ex:[],v:[]};
    if(C[c].duel){g.ph='claim';if(POOL[c]){const z=POOL[c][R(POOL[c].length)];g.pend.q='คำว่า “'+z+'”';say(g,'คำที่สุ่มได้: '+z)}else g.pend.q='แข่งกับ '+p.name;g.pend.ask=[tg];g.who=tg}
    else if(c==='rps'){g.ph='rps';g.pend.ask=[w,tg];g.who=w}
-   else if(C[c].ask||C[c].show){const z=POOL[c]?POOL[c][R(POOL[c].length)]:'';g.ph='claim';g.pend.q=(C[c].ask||C[c].show).replace('#',z);if(z)say(g,C[c].ask?(C[c].s?'คำที่สุ่มได้: ':'สีที่สุ่มได้: ')+z:g.pend.q);
+   else if(C[c].ask||C[c].show){const z=POOL[c]?POOL[c][R(POOL[c].length)]:'';g.ph='claim';g.pend.q=(C[c].ask||C[c].show).replace('#',z);if(z)say(g,C[c].ask?(C[c].lb||(C[c].s?'คำที่สุ่มได้: ':'สีที่สุ่มได้: '))+z:g.pend.q);
     g.pend.ask=g.p.map((_,i)=>(w+i)%g.p.length).filter(i=>C[c].show?i!==performer(g.pend):!C[c].give||i!==w);g.who=g.pend.ask[0]}
-   else if(c==='vote'){g.ph='vote';g.pend.ask=g.p.map((_,i)=>(w+i)%g.p.length);g.who=w}
+   else if(c==='ruOwn'){g.ph='write';g.who=w}
+   else if(C[c].vq){g.ph='vote';g.pend.ask=g.p.map((_,i)=>(w+i)%g.p.length);g.who=w}
    else if(C[c].pk){g.pend.q=C[c].pk.replace('#',POOL[c][R(POOL[c].length)]);say(g,g.pend.q);g.ph='pick';g.who=w}
    else{g.pend.ask=asks(g,c,w,tg);if(g.pend.ask.length){g.ph='react';g.who=g.pend.ask[0]}else resolve(g)}}}
+ else if(g.ph==='write'&&a.k==='write'){const txt=String(a.txt||'').replace(/\s+/g,' ').trim().slice(0,60);if(!txt)return g;setRule(g,{c:'ruOwn',by:w,txt});result(g,'กฎใหม่: '+txt,{k:'own',txt,by:w});after(g,[])}
  else if(g.ph==='react'){const d=g.pend;
   const cont=()=>{d.ask.shift();if(d.ask.length)g.who=d.ask[0];else resolve(g)};
   if(a.k==='no')cont();
@@ -248,6 +275,6 @@ const act=(g,a)=>{const w=a.w!==undefined&&waiting(g).includes(a.w)?a.w:g.who,p=
   if(d.ask.length)g.who=d.ask[0];else{const x=d.r[d.by],y=d.r[d.tg],r=(x-y+3)%3,A=g.p[d.by].name,B=g.p[d.tg].name;result(g,A+' ออก'+RP[x]+' '+B+' ออก'+RP[y]+(r?' '+(r===1?A:B)+' ชนะ':' เสมอ'),{k:'rps',a:d.by,b:d.tg,x,y,w:r===1?d.by:r===2?d.tg:-1});
    if(r===1)take(g,d.by,d.tg,3);else if(r===2)take(g,d.tg,d.by,3);else{draw(g,d.by,1);draw(g,d.tg,1)}after(g,[])}}
  else if(g.ph==='vote'&&a.k==='vote'&&g.p[a.v]){const d=g.pend;d.v.push(a.v);d.ask=d.ask.filter(i=>i!==w);
-  if(d.ask.length)g.who=d.ask[0];else{const n=g.p.map((_,i)=>d.v.filter(v=>v===i).length),m=Math.max(...n),l=n.flatMap((v,i)=>v===m?[i]:[]);l.forEach(i=>lose(g,i,2));result(g,'ผลโหวต: '+l.map(i=>g.p[i].name).join(' และ ')+' รับเคสไป ทิ้ง 2 ใบ',{k:'vote',n,l});after(g,[])}}
+  if(d.ask.length)g.who=d.ask[0];else{const n=g.p.map((_,i)=>d.v.filter(v=>v===i).length),m=Math.max(...n),l=n.flatMap((v,i)=>v===m?[i]:[]);l.forEach(i=>lose(g,i,2));result(g,'ผลโหวต: '+l.map(i=>g.p[i].name).join(' และ ')+' '+C[d.c].vr+' ทิ้ง 2 ใบ',{k:'vote',n,l});after(g,[])}}
  return g};
-export{C,WIN,RUSH,ok10,has,newGame,usable,RP,act,waiting,performer};
+export{C,WIN,RUSH,ok10,has,newGame,usable,RP,act,waiting,performer,rule,goal,mustPlay,OWN};

@@ -44,7 +44,8 @@ input,select{display:block;width:100%;min-height:46px;margin-top:4px;padding:8px
 .ab .mini{min-height:44px;text-decoration:underline}
 .wl{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center}.wl figure{margin:0;display:grid;justify-items:center;font-size:14px;color:var(--soft)}.wl b{color:var(--ink)}.wl svg{width:52px;height:50px;opacity:.45}.wl .ok{color:#0d7a74;font-weight:600}.wl .ok svg{opacity:1}
 @media(max-width:600px){#pls.many{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}#pls.many .pl{grid-template-columns:24px minmax(0,1fr);padding:4px 6px;font-size:14px}#pls.many .pl svg{width:24px;height:24px}#pls.many .ct{grid-column:1/-1;font-size:18px;line-height:1.2}#pls.many .sk{display:none}#pls.many small{overflow:hidden;text-overflow:ellipsis}}
-#cur{display:grid;gap:6px;margin-top:8px}#cur:empty{display:none}.cz{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;background:#3b1d5c;color:#fff;border-radius:14px;padding:6px 12px}.cz.me{background:#d8281c}.cz svg{width:40px;height:40px;flex:none}.cz p{margin:0;flex:1 1 190px;line-height:1.35}.cz small{display:block;opacity:.8;font-size:13px}.cz .btn{background:#ffc526;color:#3b0d14;box-shadow:0 3px 0 #a36a00}
+.op{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px;font-size:13px}
+#cur{display:grid;gap:6px;margin-top:8px}#cur:empty{display:none}.cz{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;background:#3b1d5c;color:#fff;border-radius:14px;padding:6px 12px}.cz.ru{background:#0d5f7a}.cz.me{background:#d8281c}.cz svg{width:40px;height:40px;flex:none}.cz p{margin:0;flex:1 1 190px;line-height:1.35}.cz small{display:block;opacity:.8;font-size:13px}.cz .btn{background:#ffc526;color:#3b0d14;box-shadow:0 3px 0 #a36a00}
 .trs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.trs>div{display:flex;gap:8px;align-items:center;background:#5a1836;color:#fff;border-radius:12px;padding:5px 8px 5px 5px}
 .see{display:flex;gap:8px;align-items:center;min-height:46px;font-weight:600;text-align:left}.see i{width:32px;height:44px;border-radius:6px;background:repeating-linear-gradient(45deg,#d8281c 0 5px,#b01c12 5px 10px);box-shadow:0 0 0 2px #fffaf0;flex:none}.trs .btn{background:#ffc526;color:#3b0d14;box-shadow:0 3px 0 #a36a00;padding:6px 14px}
 #peek{max-width:380px;text-align:center}#peek .k{margin:6px auto 14px;zoom:1.25}#peek .opts{margin-bottom:12px}
@@ -122,6 +123,7 @@ dialog h2{font-size:30px}dialog h3{font-size:21px;margin-top:14px}dialog li{marg
 <li><b>ถามทั้งวง:</b> ทุกคนตอบใช่หรือไม่ใช่ตามจริง ใครโกหกให้เพื่อนจัดการกันเอง</li>
 <li><b>เล่นในที่ทำงาน:</b> อย่าเอาชื่อหรือเรื่องของคนไข้จริงมาใช้เป็นมุก และถ้ามีเคสเข้า ลุกไปได้เลย เกมข้ามตาให้ ส่วนการ์ดแมสก์ ห้ามถอดแมสก์เพื่อหนีการ์ดนะ</li>
 <li><b>ร้องเพลง:</b> เกมสุ่มคำให้ ร้องท่อนไหนก็ได้ที่มีคำนั้น คนอื่นกดตัดสิน เสียงผ่านถึงครึ่งถือว่าผ่าน ถ้าอยู่ใกล้คนไข้ ร้องเบา ๆ นะ</li>
+<li><b>กฎใหม่:</b> มีผลกับทุกคนจนกว่าจะมีกฎเรื่องเดียวกันมาแทน หรือมีคนเล่น “กลับไปใช้คู่มือเดิม” กฎที่คนเล่นตั้งเอง ให้คนตั้งกด<b>มีคนฝ่าฝืน!</b> เมื่อเห็นคนทำผิด</li>
 <li><b>คำสาป:</b> คนโดนต้องทำตามจนกว่าจะวนมาถึงตาคนเล่น ถ้าหลุด คนเล่นกด<b>พลาดแล้ว!</b> เพื่อหยิบ 3 ใบ ถ้าทำได้จนครบ คนโดนจั่ว 1 ใบ (เฉพาะคำสาปรายคน)</li>
 <li><b>ชี้ตัว:</b> คนเล่นชี้คนที่ตรงที่สุดในวง เลือกตัวเองก็ได้</li>
 <li><b>แก้เกม:</b> ใช้ได้ตอนที่คุณโดนการ์ดของคนอื่น เกมจะถามให้เอง มินิเกมและการ์ดเปลี่ยนกฎแก้ไม่ได้ ส่วนการ์ดถามทั้งวงแก้ได้ด้วย “วันนั้นใช้ AL ค่ะ” เท่านั้น</li>
@@ -135,7 +137,7 @@ dialog h2{font-size:30px}dialog h3{font-size:21px;margin-top:14px}dialog li{marg
 <div id="toast" role="status" hidden></div>
 
 <script type="module">
-import{C,WIN,RUSH,ok10,usable,RP,waiting,performer}from'./game.js';
+import{C,WIN,RUSH,ok10,usable,RP,waiting,performer,rule,goal,mustPlay,OWN}from'./game.js';
 {
 
 
@@ -337,6 +339,24 @@ Object.assign(ART,{
  sDuel:()=>F(20,42,17,2)+F(80,42,17,2,'#a9a29c')+MIC(43,40,18)+MIC(57,40,-18)+NOTE(50,20),
  sAll:()=>F(16,50,12,1)+F(50,50,12,0,'#a9a29c')+F(84,50,12,3,'#e58ba5')+MIC(50,16)+L('M34 18q-14 2-18 12M66 18q14 2 18 12','#1667b8',3),
  mHum:()=>F(34,44,20,0)+NOTE(66,30,'#1667b8',20)+NOTE(84,20,'#d8281c',16)+NOTE(82,46,'#0d7a74',15)});
+const ASKME=(c)=>F(24,46,16,1,c)+BB(30,1,66,'อธิบายที!','#fffaf0','#d8281c',12);
+Object.assign(ART,{
+ rIsan:()=>S('M58 44h28l-4 22H62z','#c98a3c')+S('M55 36h34v10H55z','#a86d28')+L('M62 52h20M63 59h18','#7a4a17',2)+ASKME(),
+ rSouth:()=>S('M0 56q12-9 25 0t25 0 25 0 25 0v14H0z','#1667b8')+S('M58 48h34l-7 11H65z','#d8281c')+S('M74 27v19H60z','#fffaf0')+ASKME('#a9a29c'),
+ rBkk:()=>S('M50 36h14v34H50zM68 28h14v42H68zM86 40h12v30H86z','#5b6770')+[[53,42],[59,42],[53,51],[59,51],[71,35],[77,35],[71,44],[77,44],[71,53],[77,53],[89,47],[89,56]].map(([x,y])=>S(`M${x} ${y}h3v4h-3z`,'#ffdf8a')).join('')+ASKME('#e58ba5'),
+ rNorth:()=>S('M38 70l22-38 14 20 9-12 17 30z','#2f7a45')+S('M54 42l6-10 7 10-4 3-3-3-3 3z','#fffaf0')+ASKME('#5a9bd0')});
+const LAW=(x,y,t,c='#0d5f7a',z=20)=>S(`M${x} ${y}h44v50h-44z`,'#fffaf0')+S(`M${x} ${y}h44v12h-44z`,c)+T(x+22,y+9.5,'กฎใหม่',8,'#fff')+T(x+22,y+37,t,z,c);
+Object.assign(ART,{
+ ruWin8:()=>F(24,42,17,0)+LAW(50,10,'8'),
+ ruWin12:()=>F(24,42,17,4)+LAW(50,10,'12','#d8281c'),
+ ruDraw:()=>F(24,42,17,0)+LAW(50,10,'+1','#1e7a4a'),
+ ruMust:()=>F(24,42,17,2)+LAW(50,10,'งาน!','#d8281c',14),
+ ruTwo:()=>F(24,42,17,1)+LAW(50,10,'×2'),
+ ruShow:()=>F(22,42,16,1)+S('M44 16h22v32H44zM70 16h22v32H70z','#5a1836')+S('M47 28h16v17H47zM73 28h16v17H73z','#fffaf0')+T(55,41,'!',14,'#d8281c')+T(81,41,'!',14,'#d8281c'),
+ ruHelp:()=>F(24,42,17,0)+LAW(50,10,'ฟรี','#1e7a4a',16),
+ ruTax:()=>F(24,42,17,3)+LAW(50,10,'−1','#d8281c'),
+ ruOwn:()=>F(28,42,19,2)+S('M54 10h40v50H54z','#fffaf0')+L('M60 22h28M60 32h22M60 42h12','#0d5f7a',3)+PEN(84,46,35,'#d8281c'),
+ ruClear:()=>F(24,42,17,0)+S('M50 18l22-6 22 6v42l-22-6-22 6z','#1667b8')+S('M54 23l16-4v31l-16 4zM74 19l16 4v31l-16-4z','#fffaf0')});
 /* END ART */
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const COL=['#e8893a','#e58ba5','#8aa83a','#5a9bd0','#e3b23c','#a57bc4','#e0552a','#3fa79b','#c9c2b4','#7d6a5c'],CN=['ส้ม','ชมพู','เขียวมะนาว','ฟ้า','เหลือง','ม่วง','ส้มแดง','เขียวน้ำทะเล','ขาวครีม','น้ำตาลเทา'];
@@ -353,7 +373,7 @@ const HAT=[['แมวเปล่า',''],
  ['ไฟส่องหัว',L('M-19-9q19-9 38 0','#3b0d14',3)+'<circle cy="-15" r="6.500" fill="#cfd8de" stroke="#3b0d14" stroke-width="2"/><circle cy="-15" r="3" fill="#ffdf8a"/>']];
 const face=(p,m=0)=>`<svg viewBox="-27 -29 54 54" aria-hidden="true">${F(0,0,20,m,COL[p?.c]||COL[0])}${HAT[p?.f]?.[1]||''}</svg>`;
 const TY={a:'แอ็กชัน',t:'กับดัก',c:'แก้เกม'};
-const tag=c=>C[c].s?'<em>ร้องเพลง</em>':C[c].z?'<em>คำสาป</em>':['rev','lock','mute'].includes(c)?'<em>เปลี่ยนกฎ</em>':C[c].m?'<em>กดจับเอง</em>':C[c].ask?'<em>ถามทั้งวง</em>':C[c].any?'<em>ชี้ตัว</em>':C[c].show?'<em>โชว์สด</em>':'',inner=c=>`<strong>${C[c].n}</strong><svg class="ar" viewBox="0 0 100 70" aria-hidden="true">${ART[c]()}</svg>${tag(c)}<span class="bx"><span>${C[c].d.replace(/(จั่ว|ทิ้ง|เสีย|หยิบคืน|หยิบ|เขาให้คุณ|ให้ผู้ชนะ|ให้อีกฝ่าย)\s?(\d) ใบ(?!ขึ้น)/g,'<b>$1 $2 ใบ</b>')}</span></span>`;
+const tag=c=>C[c].ru||c==='ruClear'?'<em>กฎใหม่</em>':C[c].vq?'<em>โหวต</em>':C[c].s?'<em>ร้องเพลง</em>':C[c].z?'<em>คำสาป</em>':['rev','lock','mute'].includes(c)?'<em>เปลี่ยนกฎ</em>':C[c].m?'<em>กดจับเอง</em>':C[c].ask?'<em>ถามทั้งวง</em>':C[c].any?'<em>ชี้ตัว</em>':C[c].show?'<em>โชว์สด</em>':'',inner=c=>`<strong>${C[c].n}</strong><svg class="ar" viewBox="0 0 100 70" aria-hidden="true">${ART[c]()}</svg>${tag(c)}<span class="bx"><span>${C[c].d.replace(/(จั่ว|ทิ้ง|เสีย|หยิบคืน|หยิบ|เขาให้คุณ|ให้ผู้ชนะ|ให้อีกฝ่าย)\s?(\d) ใบ(?!ขึ้น)/g,'<b>$1 $2 ใบ</b>')}</span></span>`;
 const kd=c=>`<div class="k ${C[c].k}">${inner(c)}</div>`;
 const CD=(x,y,a,k)=>`<g transform="translate(${x} ${y}) rotate(${a})"><rect x="-19" y="-27" width="38" height="54" rx="6" fill="${k}"/><rect x="-14" y="-10" width="28" height="32" rx="3" fill="#fffaf0"/></g>`,CT=(x,y,z,m,c,t)=>`<g transform="translate(${x} ${y}) scale(${z})">${S('M-17 14q17 10 34 0l9 34h-52z',COL[c])}${F(0,0,20,m,COL[c])}${HAT[t][1]}</g>`,PW=(x,y,c)=>`<ellipse cx="${x}" cy="${y}" rx="17" ry="13" fill="${COL[c]}"/>`+L(`M${x-5} ${y-8}v7M${x+5} ${y-8}v7`,'#3b0d14',2);
 $('hero').innerHTML=CT(112,128,2.7,1,3,1)+CT(408,128,2.7,3,8,4)+CT(260,104,3.3,2,0,2)+S('M0 212h520v48H0z','#8a5a2b')+S('M0 212h520v9H0z','#a8743c')+CD(222,186,-22,'#b8450a')+CD(246,178,-8,'#0d7a74')+CD(272,178,7,'#5a1836')+CD(297,186,21,'#b8450a')+PW(206,212,0)+PW(314,212,0)+PW(76,212,3)+PW(148,212,3)+PW(372,212,8)+PW(444,212,8)+L('M40 60l-14-20M22 92H2M480 60l14-20M498 92h20','#d8281c',8);
@@ -373,23 +393,23 @@ const headOf=e=>e.no?`${bn(e.w)} พลาดคำสาป ${chip(e.c)} ขอ
 const HN=['<circle cx="31" cy="33" r="21" fill="#e9b083"/>'+L('M20 22v13M28 19v15M36 19v15M44 23v12','#b27346',3),
  S('M16 30h32v24q-16 8-32 0z','#e9b083')+L('M19 32V12M27 32V7M36 32V7M44 32V12M15 44L6 34','#e9b083',7),
  '<circle cx="31" cy="44" r="14" fill="#e9b083"/>'+L('M26 36L16 8M36 36L48 9','#e9b083',8)+L('M26 42v8M34 42v8','#b27346',3)];
-let known=null,knownId='',pops=[],popT=0,popping=false,mini='',askKey='';
+let draft='',known=null,knownId='',pops=[],popT=0,popping=false,mini='',askKey='';
 function news(){if(knownId!==g.id){knownId=g.id;known=new Map(g.log.map(e=>[e.q,e.x.length]));pops=[];closePop();return}
  const it=[];for(const e of [...g.log].reverse()){if(!e.q)continue;const old=known.get(e.q);known.set(e.q,e.x.length);
   if(old===undefined){if(e.c||e.hot||e.x.length)it.push({e,x:e.x,r:e.r,fresh:true})}else if(e.x.length>old)it.push({e,x:e.x.slice(old),r:e.r})}
  const mineNow=g.ph==='react'&&g.p[g.who].id===me;
  const show=it.filter(t=>!(mineNow&&t.fresh&&t.e.c===g.pend.c&&t.e.w===g.pend.by));
- if(!show.length)return;const snap=show.slice(-4).map(item);if(pops.length>2)pops.splice(0,pops.length-2);pops.push(snap);if(!popping)nextPop()}
+ if(!show.length)return;const snap=show.slice(-4).map(item);if(pops.length>2)pops.splice(0,pops.length-2);pops.push(snap);if(g.ph==='end'){pops=[snap];nextPop()}else if(!popping)nextPop()}
 function resBox(r){const f=(i,c='',t='')=>`<figure class="${c}">${face(g.p[i],c==='lo'||c==='hit'?3:0)}<b>${nmx(i)}</b>${t}</figure>`;
  if(r.k==='rps')return f(r.a,r.w===r.a?'wi':r.w<0?'':'lo',`<svg class="hn" viewBox="0 0 62 62">${HN[r.x]}</svg>${RP[r.x]}`)+`<strong>${r.w<0?'เสมอ':'VS'}</strong>`+f(r.b,r.w===r.b?'wi':r.w<0?'':'lo',`<svg class="hn" viewBox="0 0 62 62">${HN[r.y]}</svg>${RP[r.y]}`);
  if(r.k==='duel')return f(r.w,'wi','ชนะ')+'<strong>+3</strong>'+f(r.l,'lo',r.t||'แพ้');
  if(r.k==='vote')return r.n.map((n,i)=>n?f(i,r.l.includes(i)?'hit':'',n+' เสียง'):'').join('');
  if(r.k==='ask')return r.v.length?r.v.map(i=>f(i,'',(r.y>0?'จั่ว ':r.g?'ให้ ':'ทิ้ง ')+Math.abs(r.y))).join(''):'<strong>ไม่มีใครเลย</strong>';
  if(r.k==='show')return f(r.p,r.ok?'wi':'hit')+`<strong>${r.ok?'ผ่าน!':'ไม่ผ่าน'}</strong><span>ให้ผ่าน ${r.yes} จาก ${r.all} เสียง</span>`;
- if(r.k==='dice')return`<strong style="font-size:56px">${r.d}</strong>`;return''}
+ if(r.k==='own')return`<strong>${esc(r.txt)}</strong>`;if(r.k==='dice')return`<strong style="font-size:56px">${r.d}</strong>`;return''}
 function item({e,x,r,fresh}){const big=fresh&&e.c;
  return{t:1700+(big?900:0)+x.length*700+(r?1100:0),h:`<div class="it">${big?kd(e.c).replace('class="k ','class="k big '):''}<div class="hd">${fresh?headOf(e):'ผลของ '+chip(e.c||'d2')}</div>${r?`<div class="res">${resBox(r)}</div>`:''}${x.map(t=>`<p class="rs">${esc(t)}</p>`).join('')}</div>`}}
-function nextPop(){clearTimeout(popT);const s=pops.shift();if(!s){closePop();if(g)render();return}popping=true;$('pop').innerHTML=`<div class="its">${s.map(i=>i.h).join('')}</div><small>แตะเพื่อปิด</small>`;$('pop').hidden=false;popT=setTimeout(nextPop,Math.min(6000,s.reduce((a,i)=>a+i.t,0)))}
+function nextPop(){clearTimeout(popT);const s=pops.shift();if(!s){closePop();if(g)render();return}popping=true;$('pop').innerHTML=`<div class="its">${s.map(i=>i.h).join('')}</div><small>แตะเพื่อปิด</small>`;$('pop').hidden=false;popT=setTimeout(nextPop,Math.min(g?.ph==='end'?3000:6000,s.reduce((a,i)=>a+i.t,0)))}
 function closePop(){clearTimeout(popT);popping=false;$('pop').hidden=true}
 $('pop').addEventListener('click',nextPop);
 
@@ -397,7 +417,7 @@ $('pop').addEventListener('click',nextPop);
 const x0=d=>!!C[d.c].ask;
 function prompt_(my,show){const d=g.pend,A=(a,t,c='')=>`<button class="btn ${c}" data-a='${JSON.stringify(a)}'>${t}</button>`,p=g.p[my?seat():g.who],wt=waiting(g),me_=seat(),part=me_>=0&&!my&&!show&&d&&(g.ph==='vote'||g.ph==='claim'&&(x0(d)||C[d.c].show&&me_!==performer(d))||g.ph==='rps'&&(me_===d.by||me_===d.tg));
  askKey=[g.id,g.r,g.t,g.ph,d?.c,d?.by,d?.tg,show?'s':my?'m':'w'].join();
- if(popping||!d||!(my||show||part)||!['react','claim','rps','vote','pick'].includes(g.ph)||mini===askKey){$('ask').hidden=true;$('ask').innerHTML='';return}
+ if(popping||!d||!(my||show||part)||!['react','claim','rps','vote','pick','write'].includes(g.ph)||mini===askKey){$('ask').hidden=true;$('ask').innerHTML='';return}
  const x=C[d.c],own=(list,no)=>`<div class="own"><p class="q">คุณมีการ์ดแก้เกม${list.length>1?'เหล่านี้':'ใบนี้'} จะใช้ไหม?</p><div class="cs">${list.map(([c,a])=>`<div>${kd(c)}${A(a,'ใช้ใบนี้','alt')}</div>`).join('')}</div>${no}</div>`,wl=`<div class="wl">${(g.ph==='rps'?[d.by,d.tg]:g.p.map((_,i)=>i).filter(i=>!(C[d.c].show&&i===performer(d)))).map(i=>`<figure class="${wt.includes(i)?'':'ok'}">${face(g.p[i])}<b>${nmx(i)}</b>${wt.includes(i)?'กำลังคิด':'ตอบแล้ว'}</figure>`).join('')}</div>`+(idle?'<button class="btn" data-do="skip">ข้ามคนที่ไม่ตอบ</button>':''),ppl=y=>`<div class="opts">${g.p.map((q,i)=>A({k:'vote',v:i},esc(q.name)+' ('+q.h.length+')')).join('')}</div>`;
  let h='';
  if(g.ph==='react'){const good=x.any&&x.y>0,seen=new Set(),list=p.h.map((c,i)=>[c,{k:'ctr',i}]).filter(([c])=>usable(d.c,c)&&!seen.has(c)&&seen.add(c));
@@ -405,25 +425,26 @@ function prompt_(my,show){const d=g.pend,A=(a,t,c='')=>`<button class="btn ${c}"
  else if(show)h=`<p class="t">โจทย์ของคุณ</p><p class="q" style="font-size:26px">${esc(d.q)}</p><p>ร้องเลย แล้วรอเพื่อนตัดสิน</p>`+wl;
  else if(part)h=`<p class="t">${g.ph==='vote'?'โหวตแล้ว':'ตอบแล้ว'}</p><p class="q">รออีก ${wt.length} คน</p>`+wl;
  else{h=kd(d.c);
-  if(x.duel)h+=`<p class="t">ดวลกับ ${nmx(d.by)}</p>${x.s?`<p class="q" style="font-size:26px">${esc(d.q)}</p>`:''}<p>${x.how} ใครแพ้เสีย 3 ใบ</p><div class="opts">${A({k:'claim',v:1},'ฉัน'+x.duel)}${A({k:'claim',v:0},'เขา'+x.duel)}</div>`;
+  if(g.ph==='write')h+=`<p class="t">ตั้งกฎให้ทั้งวง</p><label style="width:100%;margin:0">กฎของคุณ<input id="own" maxlength="60" autocomplete="off" placeholder="เช่น ห้ามไขว่ห้าง"></label><div class="opts">${OWN.map((t,i)=>`<button class="btn ghost" data-do="ex" data-i="${i}">${t}</button>`).join('')}</div><button class="btn" data-do="write">ประกาศกฎ</button>`;
+  else if(x.duel)h+=`<p class="t">ดวลกับ ${nmx(d.by)}</p>${x.s?`<p class="q" style="font-size:26px">${esc(d.q)}</p>`:''}<p>${x.how} ใครแพ้เสีย 3 ใบ</p><div class="opts">${A({k:'claim',v:1},'ฉัน'+x.duel)}${A({k:'claim',v:0},'เขา'+x.duel)}</div>`;
   else if(g.ph==='rps')h+=`<p class="t">คุณออกอะไรดี</p><div class="opts">${RP.map((n,v)=>`<button class="btn" style="border-radius:16px" data-a='{"k":"rps","v":${v}}'><svg width="54" height="54" viewBox="0 0 62 62" style="display:block;margin:auto">${HN[v]}</svg>${n}</button>`).join('')}</div>`;
-  else if(g.ph==='vote')h+=`<p class="t">ใครควรรับเคสห้าโมงเย็น?</p>`+ppl();
+  else if(g.ph==='vote')h+=`<p class="t">${x.vq}</p><p>คนโดนมากสุด ทิ้ง 2 ใบ</p>`+ppl();
   else if(g.ph==='pick')h+=`<p class="t">${esc(d.q)}</p><p>ชี้ตัวได้เลย คนนั้น${x.y>0?'จั่ว':'ทิ้ง'} ${Math.abs(x.y)} ใบ เลือกตัวเองก็ได้</p>`+ppl();
   else if(x.show)h+=`<p class="t">${nmx(performer(d))} ต้อง${esc(d.q)}</p><p>ฟังให้จบก่อนตัดสิน</p><div class="opts">${A({k:'claim',v:1},'ผ่าน')}${A({k:'claim',v:0},'ไม่ผ่าน','ghost')}</div>`;
   else{const al=x.y<0&&(g.mute??-1)<0&&p.h.includes('leave');h+=`<p class="t">${esc(d.q)}</p><p>${x.yn?'ถ้า'+x.yn[0]:'ถ้าใช่'} คุณ${x.y>0?'จั่ว':x.give?'ให้การ์ดคนเล่น':'ทิ้ง'} ${Math.abs(x.y)} ใบ ตอบตามจริงนะ</p><div class="opts">${A({k:'claim',v:1},x.yn?.[0]||'ใช่')}${A({k:'claim',v:0},x.yn?.[1]||'ไม่ใช่','ghost')}</div>`+(al?own([['leave',{k:'claim',v:2}]],'<p>ใช้เมื่อคำตอบคือใช่ จะได้ไม่ต้องทิ้ง</p>'):'')}}
  h=`<div class="ab">${h}<button class="mini" data-do="mini">ย่อไว้ก่อน ขอดูการ์ดในมือ</button></div>`;
- if($('ask').dataset.h!==h||$('ask').hidden){$('ask').dataset.h=h;$('ask').innerHTML=h;$('ask').hidden=false;$('ask').scrollTop=0}}
+ if($('ask').dataset.h!==h||$('ask').hidden){$('ask').dataset.h=h;$('ask').innerHTML=h;$('ask').hidden=false;$('ask').scrollTop=0;if($('own')){$('own').value=draft;$('own').oninput=e=>draft=e.target.value;$('own').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)DO.write()}}}}
 
 function render(){
  if(!g)return;
- if($('peek').open&&(g.ph==='end'||!g.p[seat()]?.tr.includes($('peek').dataset.t)))$('peek').close();if(g.ph==='end'&&$('rules').open)$('rules').close();
+ if($('peek').open&&(g.ph==='end'||$('peek').dataset.t&&!g.p[seat()]?.tr.includes($('peek').dataset.t)))$('peek').close();if(g.ph==='end'&&$('rules').open)$('rules').close();
  if(g.ph==='end'&&!popping)winner();else if(g.ph!=='end')$('win').hidden=true;const my=mine(),w=my?seat():g.who,p=g.p[w],wt=waiting(g),end=g.ph==='end',vi=seat(),V=g.p[vi],kb=$('ctl').contains(document.activeElement);
  const vh=V?V.h:[];if(sel>=vh.length||!my)sel=-1;const sc=sel>=0?vh[sel]:null;if(!sc)aimg=false;
  $('rcode').innerHTML='ห้อง <b>'+esc(code)+'</b>';
  $('pls').classList.toggle('many',g.p.length>6);
- $('pls').innerHTML=g.p.map((q,i)=>{const n=q.h.length;return`<div class="pl${wt.includes(i)?' on':''}${ok10(g,n)?' ten':''}">${face(q,end?(i===g.win?0:3):ok10(g,n)?1:n<3?3:0)}<div><b style="display:block">${esc(q.name)}</b><small>${q.id===me?'คุณ ':q.on===false?'หลุด ':q.away?'ไม่อยู่ ':''}${q.skip?'โดนข้ามตา ':''}กับดัก ${q.tr.length}</small></div><span class="ct">${n}/10</span><div class="sk" aria-hidden="true">${'<i></i>'.repeat(Math.min(n,10))+'<i class="x"></i>'.repeat(Math.max(0,Math.min(4,n-10)))}</div></div>`}).join('');
- const nm=i=>esc(g.p[i]?.name);$('rnd').textContent=g.r>=RUSH?'9 ใบขึ้นไปชนะ':'รอบ '+g.r;
- $('cur').innerHTML=end?'':(g.curses||[]).map(z=>{const mineZ=z.by===vi,on=z.on.includes(vi);return`<div class="cz${on?' me':''}">${face(g.p[z.on[0]],3)}<p><b>${C[z.c].tg?nm(z.on[0]):'ทุกคนยกเว้น '+nm(z.by)}</b> ${esc(C[z.c].z)}<small>จนถึงตา ${nm(z.by)}</small></p>${mineZ?z.on.map(i=>`<button class="btn" data-do="fail" data-u="${+z.u}" data-i="${i}">${C[z.c].tg?'พลาดแล้ว!':nm(i)+' พลาด'}</button>`).join(''):''}</div>`}).join('');
+ $('pls').innerHTML=g.p.map((q,i)=>{const n=q.h.length;return`<div class="pl${wt.includes(i)?' on':''}${ok10(g,n)?' ten':''}">${face(q,end?(i===g.win?0:3):ok10(g,n)?1:n<3?3:0)}<div><b style="display:block">${esc(q.name)}</b><small>${q.id===me?'คุณ ':q.on===false?'หลุด ':q.away?'ไม่อยู่ ':''}${q.skip?'โดนข้ามตา ':''}กับดัก ${q.tr.length}</small></div><span class="ct">${n}/${goal(g)}</span>${rule(g,'trap')&&q.tr.length?`<div class="op">${q.tr.map(c=>`<span class="chip t">${C[c]?.n||''}</span>`).join('')}</div>`:''}<div class="sk" aria-hidden="true">${'<i></i>'.repeat(Math.min(n,10))+'<i class="x"></i>'.repeat(Math.max(0,Math.min(4,n-10)))}</div></div>`}).join('');
+ const nm=i=>esc(g.p[i]?.name);$('rnd').textContent=g.r>=RUSH?goal(g)-1+' ใบขึ้นไปชนะ':'รอบ '+g.r;
+ $('cur').innerHTML=end?'':(g.rules||[]).map(z=>`<div class="cz ru"><p><b>กฎใหม่</b> ${esc(z.txt||C[z.c].rt)}<small>${z.txt?'ตั้งโดย '+nm(z.by)+' ฝ่าฝืนทิ้ง 2 ใบ ':''}มีผลจนกว่าจะมีกฎมาแทน</small></p>${z.txt&&z.by===vi?`<button class="btn" data-do="who" data-u="${+z.u}">มีคนฝ่าฝืน!</button>`:''}</div>`).join('')+(g.curses||[]).map(z=>{const mineZ=z.by===vi,on=z.on.includes(vi);return`<div class="cz${on?' me':''}">${face(g.p[z.on[0]],3)}<p><b>${C[z.c].tg?nm(z.on[0]):'ทุกคนยกเว้น '+nm(z.by)}</b> ${esc(C[z.c].z)}<small>จนถึงตา ${nm(z.by)}</small></p>${mineZ?z.on.map(i=>`<button class="btn" data-do="fail" data-u="${+z.u}" data-i="${i}">${C[z.c].tg?'พลาดแล้ว!':nm(i)+' พลาด'}</button>`).join(''):''}</div>`}).join('');
  $('show').innerHTML=(g.show?`<figure>${kd(g.show.c)}<figcaption>${nm(g.show.by)}${g.show.tg>=0?' ใส่ '+nm(g.show.tg):''}</figcaption></figure>`:`<figure><div class="k bk"><svg viewBox="-28 -32 56 56">${F(0,0,22,1,'#ffc526')}</svg></div><figcaption>เหลือในกอง ${g.deck.length} ใบ</figcaption></figure>`)+g.hits.slice(-1).map(h=>`<figure>${kd(h.c)}<figcaption>กับดักของ ${nm(h.o)} โดน ${nm(h.x)}</figcaption></figure>`).join('');
  const rl=[(g.dir||1)<0?'เล่นย้อนทิศ':'',(g.lock??-1)>=0?'ห้ามใครชนะจนถึงตา '+g.p[g.lock]?.name:'',(g.mute??-1)>=0?'ห้ามแก้เกมจนถึงตา '+g.p[g.mute]?.name:''].filter(Boolean);
  $('log').innerHTML=(rl.length&&!end?`<li class="rl">กฎตอนนี้: ${esc(rl.join(' และ '))}</li>`:'')+g.log.map((e,i)=>{const t=e.c&&C[e.c];
@@ -434,15 +455,16 @@ function render(){
  const mineShow=g.ph==='claim'&&C[g.pend.c].show&&performer(g.pend)===vi;
  if(end)h=`<p class="t">${nm(g.win)} ชนะ!</p>`;
  else if(mineShow)h=`<p class="t">โจทย์ของคุณ</p><p style="font-size:20px;font-weight:600">${esc(g.pend.q)}</p><p>ร้องเลย แล้วรอเพื่อนตัดสิน</p>`+(idle?'<button class="btn" data-do="skip">ข้ามคนที่ไม่ตอบ</button>':'');
- else if(!my)h=`<p class="t">รอ ${wt.map(nm).join(', ')}</p><p>${{turn:'กำลังเลือกว่าจะทำอะไร…',react:'กำลังคิดว่าจะแก้เกมไหม…',rps:'กำลังเลือกค้อน กระดาษ กรรไกร…',vote:'กำลังโหวต…',pick:'กำลังเลือก: '+esc(g.pend?.q||''),claim:'กำลังตอบ: '+esc(g.pend?.q||'')}[g.ph]}</p>`+(idle&&V?'<button class="btn" data-do="skip">ข้ามตานี้</button>':'');
+ else if(!my)h=`<p class="t">รอ ${wt.map(nm).join(', ')}</p><p>${{turn:'กำลังเลือกว่าจะทำอะไร…',react:'กำลังคิดว่าจะแก้เกมไหม…',rps:'กำลังเลือกค้อน กระดาษ กรรไกร…',vote:'กำลังโหวต…',write:'กำลังเขียนกฎใหม่…',pick:'กำลังเลือก: '+esc(g.pend?.q||''),claim:'กำลังตอบ: '+esc(g.pend?.q||'')}[g.ph]}</p>`+(idle&&V?'<button class="btn" data-do="skip">ข้ามตานี้</button>':'');
  else if(g.ph==='rps')h=`<p class="t">${esc(p.name)} ออกอะไรดี</p><div class="opts">${RP.map((n,v)=>A({k:'rps',v},n)).join('')}</div>`;
  else if(g.ph==='claim'){const c=C[g.pend.c];h=c.duel?`<p class="t">ดวลกับ ${nm(g.pend.by)} ${c.s?esc(g.pend.q):''}</p><p>${c.how} ใครแพ้เสีย 3 ใบ</p><div class="opts">${A({k:'claim',v:1},'ฉัน'+c.duel)}${A({k:'claim',v:0},'เขา'+c.duel,'ghost')}</div>`:c.ask?`<p class="t">${esc(g.pend.q)}</p><p>${c.yn?'ถ้า'+c.yn[0]:'ถ้าใช่'} คุณต้อง${c.y>0?'จั่ว':c.give?'ให้การ์ดคนเล่น':'ทิ้ง'} ${Math.abs(c.y)} ใบ ตอบตามจริงนะ เพื่อนดูอยู่</p><div class="opts">${A({k:'claim',v:1},c.yn?.[0]||'ใช่')}${c.y<0&&(g.mute??-1)<0&&p.h.includes('leave')?A({k:'claim',v:2},'ใช่ แต่ใช้ “'+C.leave.n+'”'):''}${A({k:'claim',v:0},c.yn?.[1]||'ไม่ใช่','ghost')}</div>`:`<p class="t">${nm(performer(g.pend))} ต้อง${esc(g.pend.q)}</p><p>ฟังให้จบก่อนตัดสิน</p><div class="opts">${A({k:'claim',v:1},'ผ่าน')}${A({k:'claim',v:0},'ไม่ผ่าน','ghost')}</div>`}
  else if(g.ph==='pick'){const y=C[g.pend.c].y;h=`<p class="t">${esc(g.pend.q)}</p><p>ชี้ตัวได้เลย คนนั้น${y>0?'จั่ว':'ทิ้ง'} ${Math.abs(y)} ใบ เลือกตัวเองก็ได้</p><div class="opts">${who({k:'vote'},1,'v')}</div>`}
- else if(g.ph==='vote')h=`<p class="t">ใครรับเคสห้าโมงเย็น?</p><p>${esc(p.name)} โหวต คนโดนมากสุดทิ้ง 2 ใบ</p><div class="opts">${who({k:'vote'},1,'v')}</div>`;
+ else if(g.ph==='write')h=`<p class="t">เขียนกฎของคุณ</p><p>พิมพ์ในหน้าต่างกลางจอได้เลย</p>`;
+ else if(g.ph==='vote')h=`<p class="t">${C[g.pend.c].vq}</p><p>คนโดนมากสุดทิ้ง 2 ใบ</p><div class="opts">${who({k:'vote'},1,'v')}</div>`;
  else if(g.ph==='react'){const x=C[g.pend.c],good=x.any&&x.y>0;h=`<p class="t">${good?nm(g.pend.tg)+' กำลังจะได้จั่ว '+x.y+' ใบ แย่งไหม':nm(g.pend.by)+' เล่น “'+x.n+'” ใส่คุณ!'}</p><p>${C[g.pend.c].d}</p><div class="opts">${p.h.map((c,i)=>usable(g.pend.c,c)&&p.h.indexOf(c)===i?A({k:'ctr',i},'ใช้ '+C[c].n):'').join('')}${A({k:'no'},good?'ปล่อยเขาไป':'ยอมโดน','ghost')}</div>`}
  else if(aimg)h=`<p class="t">${C[sc].any?C[sc].d:C[sc].n+' ใส่ใคร'}</p><div class="opts">${who({k:'play',i:sel},C[sc].any)}<button class="btn ghost" data-do="un">ย้อน</button></div>`;
  else{const act=sc&&C[sc].k==='a',tp=sc&&C[sc].k==='t',ok=tp&&!g.placed&&!g.acted&&p.tr.length<3;
-  h=`<p class="t">ตาของ ${esc(p.name)}</p><p>${sc?C[sc].n+': '+C[sc].d+(tp&&!ok?' (ตอนนี้วางเพิ่มไม่ได้)':C[sc].k==='c'?' ใช้ได้ตอนโดนเล่นใส่เท่านั้น':''):g.acted?'เล่นแอ็กชันเพิ่มได้อีก '+g.left+' ใบ':'แตะการ์ดเพื่อเล่น หรือจั่วจากกอง'}</p><div class="opts">${act?(C[sc].tg?'<button class="btn" data-do="aim">เล่นใบนี้</button>':A({k:'play',i:sel},'เล่นใบนี้')):''}${ok?A({k:'trap',i:sel},'วางคว่ำเป็นกับดัก'):''}${g.acted?A({k:'done'},'จบตา','ghost'):A({k:'draw'},'จั่ว '+(g.r>=RUSH?2:1)+' ใบ',sc?'ghost':'')}</div>`}
+  h=`<p class="t">ตาของ ${esc(p.name)}</p><p>${sc?C[sc].n+': '+C[sc].d+(tp&&!ok?' (ตอนนี้วางเพิ่มไม่ได้)':C[sc].k==='c'?' ใช้ได้ตอนโดนเล่นใส่เท่านั้น':''):g.acted?'เล่นแอ็กชันเพิ่มได้อีก '+g.left+' ใบ':mustPlay(g,p)?'ตอนนี้มีกฎห้ามจั่วถ้ามีแอ็กชัน แตะแอ็กชันเพื่อเล่น':'แตะการ์ดเพื่อเล่น หรือจั่วจากกอง'}</p><div class="opts">${act?(C[sc].tg?'<button class="btn" data-do="aim">เล่นใบนี้</button>':A({k:'play',i:sel},'เล่นใบนี้')):''}${ok?A({k:'trap',i:sel},'วางคว่ำเป็นกับดัก'):''}${g.acted?A({k:'done'},'จบตา','ghost'):mustPlay(g,p)?'':A({k:'draw'},'จั่ว '+((g.r>=RUSH?2:1)+(rule(g,'draw')==='ruDraw'?1:0))+' ใบ',sc?'ghost':'')}</div>`}
  $('ctl').innerHTML=h;if(kb)$('ctl').querySelector('button')?.focus();
  prompt_(my,mineShow);if(mini===askKey&&g.pend)$('ctl').insertAdjacentHTML('beforeend','<button class="btn ghost" data-do="big">ขยายกลางจอ</button>');
  const sx=$('hand')?.scrollLeft||0;
@@ -476,7 +498,7 @@ function lobby(){view('home');$('win').hidden=true;$('ask').hidden=true;pops=[];
 /* จบตา: ประกาศผู้ชนะ แล้วพาทุกคนกลับห้องรอ */
 let endT=0,left=0,wonId='';
 function winner(){if(wonId===g.id)return;wonId=g.id;left=20;const w=g.p[g.win],seated=seat()>=0;
- $('win').innerHTML=`<div class="wb"><div class="wf">${face(w)}<svg class="cr" viewBox="0 0 60 34" aria-hidden="true">${S('M4 32L0 6l16 12L30 0l14 18L60 6l-4 26z','#ffc526')}</svg></div><p>ผู้ชนะ</p><h2>${esc(w.name)}</h2><p>เริ่มตาด้วย ${w.h.length} ใบ${w.h.length===WIN?'พอดีเป๊ะ':' ในช่วงใกล้เลิกงาน'}</p><ul>${g.p.map((p,i)=>i===g.win?'':`<li>${face(p,3)}<span>${esc(p.name)}</span><b>${p.h.length} ใบ</b></li>`).join('')}</ul>${seated?'<button class="btn" data-do="again">กลับห้องรอ</button>':''}<p id="cd"></p></div>`;
+ $('win').innerHTML=`<div class="wb"><div class="wf">${face(w)}<svg class="cr" viewBox="0 0 60 34" aria-hidden="true">${S('M4 32L0 6l16 12L30 0l14 18L60 6l-4 26z','#ffc526')}</svg></div><p>ผู้ชนะ</p><h2>${esc(w.name)}</h2><p>เริ่มตาด้วย ${w.h.length} ใบ${g.r<RUSH?'พอดีเป๊ะ':' ในช่วงใกล้เลิกงาน'}</p><ul>${g.p.map((p,i)=>i===g.win?'':`<li>${face(p,3)}<span>${esc(p.name)}</span><b>${p.h.length} ใบ</b></li>`).join('')}</ul>${seated?'<button class="btn" data-do="again">กลับห้องรอ</button>':''}<p id="cd"></p></div>`;
  $('win').hidden=false;$('win').querySelector('button')?.focus();clearInterval(endT);
  const tick=()=>{if(g?.id!==wonId||g.ph!=='end')return clearInterval(endT);$('cd').textContent='กลับห้องรออัตโนมัติใน '+Math.max(0,left)+' วินาที';if(left--<=0){clearInterval(endT);if(seated)send({t:'again'})}};tick();endT=setInterval(tick,1000)}
 const nick=i=>{const v=$(i).value.trim();if(!v){toast('ใส่ชื่อก่อนนะ');$(i).focus();return''}store('st-name',v);return v};
@@ -489,6 +511,8 @@ const DO={
  peek(b){const c=b.dataset.t;$('peek').dataset.t=c;$('peek').innerHTML=`<h2>กับดักของคุณ</h2>${kd(c)}<p style="margin:0 0 12px">${C[c].m?'ใครพลาด? แตะชื่อเพื่อจับ':'ใบนี้ทำงานเองเมื่อมีคนเข้าเงื่อนไข'}</p>${C[c].m?`<div class="opts">${g.p.map((q,i)=>q.id===me?'':`<button class="btn" data-do="call" data-t="${c}" data-i="${i}">${esc(q.name)}</button>`).join('')}</div>`:''}<button class="btn ghost" data-do="shut">ปิด</button>`;if(!$('peek').open)$('peek').showModal()},
  shut(){$('peek').close()},call(b){send({t:'call',c:b.dataset.t,tg:+b.dataset.i});$('peek').close()},
  fail(b){send({t:'fail',u:+b.dataset.u,tg:+b.dataset.i})},
+ ex(b){draft=OWN[+b.dataset.i];$('own').value=draft;$('own').focus()},write(){if(!draft.trim())return toast('พิมพ์กฎก่อนนะ');send({t:'act',a:{k:'write',txt:draft}});draft=''},broke(b){send({t:'broke',u:+b.dataset.u,tg:+b.dataset.i});if($('peek').open)$('peek').close()},
+ who(b){const z=g.rules.find(z=>z.u===+b.dataset.u);if(!z)return;$('peek').dataset.t='';$('peek').innerHTML=`<h2>ใครฝ่าฝืนกฎ?</h2><p>${esc(z.txt)}</p><div class="opts">${g.p.map((q,i)=>q.id===me?'':`<button class="btn" data-do="broke" data-u="${+z.u}" data-i="${i}">${esc(q.name)}</button>`).join('')}</div><button class="btn ghost" data-do="shut">ปิด</button>`;$('peek').showModal()},
  mini(){mini=askKey;render()},big(){mini='';render()}
 };
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
